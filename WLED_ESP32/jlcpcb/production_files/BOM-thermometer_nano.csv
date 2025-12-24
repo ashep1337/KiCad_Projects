@@ -1,0 +1,22 @@
+Comment,Designator,Footprint,LCSC,Quantity
+.1uf,"C10,C11,C6,C7,C9",C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,C110254,5
+100R,R6,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,C2889469,1
+100R,R5,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,C2889525,1
+100pF,C4,C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,C13986,1
+100uF,C3,C_Radial_D10.0mm_H16.0mm_P5.00mm,C9900004739,1
+10k,"R3,R4",R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,C9900234692,2
+10uf,C8,C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,C454408,1
+10uf,C1,C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,C9900213861,1
+2x22,"C2,C5",C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,C919176,2
+6.8uH,L1,L_1210_3225Metric,C3002562,1
+AP63200WU,U2,TSOT-23-6,C2071868,1
+Barrel_Jack,J1,BarrelJack_GCT_DCJ200-10-A_Horizontal,C9900230479,1
+ESP32-C3-MINI-1,U3,ESP32-C3-MINI-1_HandSoldering,C2838502,1
+Lever Lock Conn,J3,Wago_734-133_1x03_P3.50mm_Vertical,,1
+~,SW2,SW_SPST_B3U-1000P,,1
+196k,R1,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,,1
+LED_Small,D1,LED_1206_3216Metric_Pad1.42x1.75mm_HandSolder,,1
+~,SW1,SW_SPST_B3U-1000P,,1
+Conn_01x12_MountingPin,J4,PinHeader_1x12_P2.54mm_Vertical,,1
+62k,R2,R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,,1
+Conn_01x06_MountingPin,J2,PinHeader_1x06_P2.54mm_Vertical,,1

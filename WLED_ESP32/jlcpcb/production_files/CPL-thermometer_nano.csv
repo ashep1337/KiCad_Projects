@@ -1,0 +1,28 @@
+Designator,Val,Package,Mid X,Mid Y,Rotation,Layer
+C1,10uf,C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,127.535,-89.21,0.0,top
+C10,.1uf,C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,151.5725,-93.21,0.0,top
+C11,.1uf,C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,140.535,-114.71,180.0,top
+C2,2x22,C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,138.235,-100.71,90.0,top
+C3,100uF,C_Radial_D10.0mm_H16.0mm_P5.00mm,126.035,-111.71,-90.0,top
+C4,100pF,C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,131.635,-100.61,90.0,top
+C5,2x22,C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,140.735,-100.71,90.0,top
+C6,.1uf,C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,138.8905,-106.576,180.0,top
+C7,.1uf,C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,144.8905,-106.576,180.0,top
+C8,10uf,C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,151.835,-100.1725,90.0,top
+C9,.1uf,C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,148.935,-100.7475,90.0,top
+D1,LED_Small,LED_1206_3216Metric_Pad1.42x1.75mm_HandSolder,145.035,-94.71,0.0,top
+J1,Barrel_Jack,BarrelJack_GCT_DCJ200-10-A_Horizontal,119.735,-98.61,-90.0,top
+J2,Conn_01x06_MountingPin,PinHeader_1x06_P2.54mm_Vertical,157.185,-86.21,-90.0,top
+J3,Lever Lock Conn,Wago_734-133_1x03_P3.50mm_Vertical,178.535,-105.71,-90.0,top
+J4,Conn_01x12_MountingPin,PinHeader_1x12_P2.54mm_Vertical,154.225,-119.21,90.0,top
+L1,6.8uH,L_1210_3225Metric,128.535,-100.61,-90.0,top
+R1,196k,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,134.135,-100.61,90.0,top
+R2,62k,R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,137.0975,-93.71,90.0,top
+R3,10k,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,146.235,-100.71,90.0,top
+R4,10k,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,143.735,-100.71,-90.0,top
+R5,100R,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,173.035,-93.21,0.0,top
+R6,100R,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,173.035,-95.71,0.0,top
+SW1,~,SW_SPST_B3U-1000P,138.8905,-110.076,0.0,top
+SW2,~,SW_SPST_B3U-1000P,144.8905,-110.076,0.0,top
+U2,AP63200WU,TSOT-23-6,128.485,-95.0725,-90.0,top
+U3,ESP32-C3-MINI-1,ESP32-C3-MINI-1_HandSoldering,162.385,-105.66,0.0,top
