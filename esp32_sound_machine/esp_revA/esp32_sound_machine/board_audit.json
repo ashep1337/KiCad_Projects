@@ -1,0 +1,50 @@
+{
+  "board_sha256": "9d39f89606e35b3669e3badaa90ee7d6621c639c19fa47acb1350f9c3056b2c5",
+  "footprints": 74,
+  "tracks": 473,
+  "vias": 176,
+  "copper_layers": [
+    "F.Cu",
+    "B.Cu",
+    "In1.Cu",
+    "In2.Cu"
+  ],
+  "tracks_by_layer": {
+    "F.Cu": 386,
+    "B.Cu": 87
+  },
+  "planes": {
+    "F.Cu": "GND",
+    "B.Cu": "GND",
+    "In1.Cu": "GND",
+    "In2.Cu": "5V_MAIN"
+  },
+  "all_vias_tented_both_sides": true,
+  "via_drills_in_smd_solder_lands": [],
+  "u1_antenna_keepout_on_all_copper": true,
+  "baseline_via_net_audit": {
+    "compared": 22,
+    "net_reassignments": [],
+    "removed": 1,
+    "added": 154
+  },
+  "usb_trunk": {
+    "length_mm": 14,
+    "width_mm": 0.32,
+    "gap_mm": 0.16,
+    "vias": 0
+  },
+  "usb_connector_to_series_resistor_mm": {
+    "A6": 26.401,
+    "B6": 26.0376,
+    "A7": 28.6179,
+    "B7": 26.0603
+  },
+  "drc_errors_warnings_unconnected_and_parity_issues": 0,
+  "limits": [
+    "USB path estimates are geometric centreline lengths including pad-centre links.",
+    "Connector duplicate-pin branches are not a single matched transmission line.",
+    "90-ohm impedance is a target, not a field-solved or fabricated measurement.",
+    "No hardware, thermal, EMC or live-stock validation has been performed."
+  ]
+}

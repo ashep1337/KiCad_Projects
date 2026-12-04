@@ -1,0 +1,3446 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>/home/ashep/dev/ai/KiCAD-MCP-Server/projects/esp32_sound_machine/esp32_sound_machine.kicad_sch</source>
+    <date>2026-11-30T22:40:41</date>
+    <tool>Eeschema 10.0.8</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>ESP32-S3 Sound Machine - System Overview</title>
+        <company/>
+        <rev>A - REVIEW DRAFT</rev>
+        <date>2026-11-22</date>
+        <source>esp32_sound_machine.kicad_sch</source>
+        <comment number="1" value="Schematic only - PCB layout and prototype validation required"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="2" name="/Power input and 3V3 regulator/" tstamps="/ff06c821-0145-4c6e-b47d-9e83caf5af1c/">
+      <title_block>
+        <title>Power Input and 3.3V Buck Regulator</title>
+        <company/>
+        <rev>A - REVIEW DRAFT</rev>
+        <date>2026-11-22</date>
+        <source>power.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="3" name="/ESP32-S3 and USB programming/" tstamps="/3ba17a65-8e33-4ce8-af80-251b7aab493e/">
+      <title_block>
+        <title>ESP32-S3 and Native USB-C Programming</title>
+        <company/>
+        <rev>A - REVIEW DRAFT</rev>
+        <date>2026-11-22</date>
+        <source>mcu_usb.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="4" name="/I2S amplifier and microSD/" tstamps="/25ab0b1d-72f7-4de7-a947-590b7edeb4ce/">
+      <title_block>
+        <title>MAX98357A Audio and microSD Storage</title>
+        <company/>
+        <rev>A - REVIEW DRAFT</rev>
+        <date>2026-11-22</date>
+        <source>audio_sd.kicad_sch</source>
+        <comment number="1" value="Library correction: MAX98357A exposed ground pad 17 is power_in"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="5" name="/Buttons and LED ring interface/" tstamps="/bafaca00-c567-4d6d-b0f8-a037958e9ac3/">
+      <title_block>
+        <title>User Controls and Addressable LED Ring</title>
+        <company/>
+        <rev>A - REVIEW DRAFT</rev>
+        <date>2026-11-22</date>
+        <source>controls_led.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C1">
+      <value>100u / 16V</value>
+      <footprint>Capacitor_SMD:CP_Elec_6.3x5.8</footprint>
+      <description>Polarized capacitor</description>
+      <fields>
+        <field name="MPN">EEE-FK1C101P</field>
+        <field name="Manufacturer">Panasonic</field>
+        <field name="Voltage">16V</field>
+        <field name="Dielectric">Aluminum</field>
+        <field name="Preferred_Supplier">DigiKey</field>
+        <field name="Footprint">Capacitor_SMD:CP_Elec_6.3x5.8</field>
+        <field name="Datasheet"/>
+        <field name="Description">Polarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C_Polarized" description="Polarized capacitor"/>
+      <property name="MPN" value="EEE-FK1C101P"/>
+      <property name="Manufacturer" value="Panasonic"/>
+      <property name="Voltage" value="16V"/>
+      <property name="Dielectric" value="Aluminum"/>
+      <property name="Preferred_Supplier" value="DigiKey"/>
+      <property name="Sheetname" value="Power input and 3V3 regulator"/>
+      <property name="Sheetfile" value="power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="CP_*"/>
+      <sheetpath names="/Power input and 3V3 regulator/" tstamps="/ff06c821-0145-4c6e-b47d-9e83caf5af1c/"/>
+      <tstamps>71941458-c1b5-4fb8-9804-a6927fd5276b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C2">
+      <value>22u / 16V X7R</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="MPN">GRM31CZ71C226ME15L</field>
+        <field name="Manufacturer">Murata</field>
+        <field name="Voltage">16V</field>
+        <field name="Dielectric">X7R</field>
+        <field name="Preferred_Supplier">DigiKey</field>
+        <field name="Tolerance">20%</field>
+        <field name="DigiKey_PN">490-GRM31CZ71C226ME15LCT-ND</field>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="GRM31CZ71C226ME15L"/>
+      <property name="Manufacturer" value="Murata"/>
+      <property name="Voltage" value="16V"/>
+      <property name="Dielectric" value="X7R"/>
+      <property name="Preferred_Supplier" value="DigiKey"/>
+      <property name="Tolerance" value="20%"/>
+      <property name="DigiKey_PN" value="490-GRM31CZ71C226ME15LCT-ND"/>
+      <property name="Sheetname" value="Power input and 3V3 regulator"/>
+      <property name="Sheetfile" value="power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Power input and 3V3 regulator/" tstamps="/ff06c821-0145-4c6e-b47d-9e83caf5af1c/"/>
+      <tstamps>b785e9ef-d708-4f92-889f-b913750e7e4e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C3">
+      <value>100n / 16V</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="MPN">GRM188R71C104KA01D</field>
+        <field name="Manufacturer">Murata</field>
+        <field name="Voltage">16V</field>
+        <field name="Dielectric">X7R</field>
+        <field name="Preferred_Supplier">DigiKey</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="GRM188R71C104KA01D"/>
+      <property name="Manufacturer" value="Murata"/>
+      <property name="Voltage" value="16V"/>
+      <property name="Dielectric" value="X7R"/>
+      <property name="Preferred_Supplier" value="DigiKey"/>
+      <property name="Sheetname" value="Power input and 3V3 regulator"/>
+      <property name="Sheetfile" value="power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Power input and 3V3 regulator/" tstamps="/ff06c821-0145-4c6e-b47d-9e83caf5af1c/"/>
+      <tstamps>d2391e7c-f0e3-410c-9ee0-f3f2fb8f65f7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C4">
+      <value>22u / 16V X7R</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="MPN">GRM31CZ71C226ME15L</field>
+        <field name="Manufacturer">Murata</field>
+        <field name="Voltage">16V</field>
+        <field name="Dielectric">X7R</field>
+        <field name="Preferred_Supplier">DigiKey</field>
+        <field name="Tolerance">20%</field>
+        <field name="DigiKey_PN">490-GRM31CZ71C226ME15LCT-ND</field>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="GRM31CZ71C226ME15L"/>
+      <property name="Manufacturer" value="Murata"/>
+      <property name="Voltage" value="16V"/>
+      <property name="Dielectric" value="X7R"/>
+      <property name="Preferred_Supplier" value="DigiKey"/>
+      <property name="Tolerance" value="20%"/>
+      <property name="DigiKey_PN" value="490-GRM31CZ71C226ME15LCT-ND"/>
+      <property name="Sheetname" value="Power input and 3V3 regulator"/>
+      <property name="Sheetfile" value="power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Power input and 3V3 regulator/" tstamps="/ff06c821-0145-4c6e-b47d-9e83caf5af1c/"/>
+      <tstamps>d9bb268e-4f85-47dd-b38d-2c4b5d8cadda</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C5">
+      <value>22u / 16V X7R</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="MPN">GRM31CZ71C226ME15L</field>
+        <field name="Manufacturer">Murata</field>
+        <field name="Voltage">16V</field>
+        <field name="Dielectric">X7R</field>
+        <field name="Preferred_Supplier">DigiKey</field>
+        <field name="Tolerance">20%</field>
+        <field name="DigiKey_PN">490-GRM31CZ71C226ME15LCT-ND</field>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="GRM31CZ71C226ME15L"/>
+      <property name="Manufacturer" value="Murata"/>
+      <property name="Voltage" value="16V"/>
+      <property name="Dielectric" value="X7R"/>
+      <property name="Preferred_Supplier" value="DigiKey"/>
+      <property name="Tolerance" value="20%"/>
+      <property name="DigiKey_PN" value="490-GRM31CZ71C226ME15LCT-ND"/>
+      <property name="Sheetname" value="Power input and 3V3 regulator"/>
+      <property name="Sheetfile" value="power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Power input and 3V3 regulator/" tstamps="/ff06c821-0145-4c6e-b47d-9e83caf5af1c/"/>
+      <tstamps>ccff9995-2227-48b4-a7a5-bc08c9354a6f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C6">
+      <value>100n / 16V</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="MPN">GRM188R71C104KA01D</field>
+        <field name="Manufacturer">Murata</field>
+        <field name="Voltage">16V</field>
+        <field name="Dielectric">X7R</field>
+        <field name="Preferred_Supplier">DigiKey</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="GRM188R71C104KA01D"/>
+      <property name="Manufacturer" value="Murata"/>
+      <property name="Voltage" value="16V"/>
+      <property name="Dielectric" value="X7R"/>
+      <property name="Preferred_Supplier" value="DigiKey"/>
+      <property name="Sheetname" value="Power input and 3V3 regulator"/>
+      <property name="Sheetfile" value="power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Power input and 3V3 regulator/" tstamps="/ff06c821-0145-4c6e-b47d-9e83caf5af1c/"/>
+      <tstamps>3a1acef6-0729-4e9a-b9f9-45f896d02105</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D1">
+      <value>SMBJ5.0CA</value>
+      <footprint>Diode_SMD:D_SMB</footprint>
+      <description>Bidirectional transient-voltage-suppression diode</description>
+      <fields>
+        <field name="MPN">SMBJ5.0CA</field>
+        <field name="Manufacturer">Littelfuse</field>
+        <field name="Notes">5V bidirectional TVS; transient protection only, NOT sustained overvoltage regulation</field>
+        <field name="Footprint">Diode_SMD:D_SMB</field>
+        <field name="Datasheet"/>
+        <field name="Description">Bidirectional transient-voltage-suppression diode</field>
+      </fields>
+      <libsource lib="Device" part="D_TVS" description="Bidirectional transient-voltage-suppression diode"/>
+      <property name="MPN" value="SMBJ5.0CA"/>
+      <property name="Manufacturer" value="Littelfuse"/>
+      <property name="Notes" value="5V bidirectional TVS; transient protection only, NOT sustained overvoltage regulation"/>
+      <property name="Sheetname" value="Power input and 3V3 regulator"/>
+      <property name="Sheetfile" value="power.kicad_sch"/>
+      <property name="ki_keywords" value="diode TVS thyrector"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/Power input and 3V3 regulator/" tstamps="/ff06c821-0145-4c6e-b47d-9e83caf5af1c/"/>
+      <tstamps>5e938de2-3658-46ca-9f35-53efe1be1982</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="F1">
+      <value>3A FAST / 125V</value>
+      <footprint>Fuse:Fuse_Littelfuse-NANO2-451_453</footprint>
+      <description>Fuse</description>
+      <fields>
+        <field name="MPN">0451003.MRL</field>
+        <field name="Manufacturer">Littelfuse</field>
+        <field name="DigiKey_PN">F2583CT-ND</field>
+        <field name="LCSC">C13982</field>
+        <field name="Footprint">Fuse:Fuse_Littelfuse-NANO2-451_453</field>
+        <field name="Datasheet"/>
+        <field name="Description">Fuse</field>
+      </fields>
+      <libsource lib="Device" part="Fuse" description="Fuse"/>
+      <property name="MPN" value="0451003.MRL"/>
+      <property name="Manufacturer" value="Littelfuse"/>
+      <property name="DigiKey_PN" value="F2583CT-ND"/>
+      <property name="LCSC" value="C13982"/>
+      <property name="Sheetname" value="Power input and 3V3 regulator"/>
+      <property name="Sheetfile" value="power.kicad_sch"/>
+      <property name="ki_keywords" value="fuse"/>
+      <property name="ki_fp_filters" value="*Fuse*"/>
+      <sheetpath names="/Power input and 3V3 regulator/" tstamps="/ff06c821-0145-4c6e-b47d-9e83caf5af1c/"/>
+      <tstamps>6bb07d24-3acf-4d14-b5f9-dbb84dad5b9b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J1">
+      <value>5V DC INPUT / 3A</value>
+      <footprint>SoundMachine:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal_Edge</footprint>
+      <description>Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <fields>
+        <field name="MPN">1715721</field>
+        <field name="Manufacturer">Phoenix Contact</field>
+        <field name="Footprint">SoundMachine:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal_Edge</field>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <libsource lib="Connector_Generic" part="Conn_01x02" description="Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="MPN" value="1715721"/>
+      <property name="Manufacturer" value="Phoenix Contact"/>
+      <property name="Sheetname" value="Power input and 3V3 regulator"/>
+      <property name="Sheetfile" value="power.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/Power input and 3V3 regulator/" tstamps="/ff06c821-0145-4c6e-b47d-9e83caf5af1c/"/>
+      <tstamps>6da7ecfa-2188-4e0f-8ba3-b099fdce734c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J2">
+      <value>LATCHING POWER SWITCH</value>
+      <footprint>TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal</footprint>
+      <description>Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <fields>
+        <field name="MPN">1715721</field>
+        <field name="Manufacturer">Phoenix Contact</field>
+        <field name="Notes">Wire off-board SW1 between pins 1 and 2; &gt;=3A DC. SW1 is included in purchasing BOM, not on PCB.</field>
+        <field name="Footprint">TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <libsource lib="Connector_Generic" part="Conn_01x02" description="Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="MPN" value="1715721"/>
+      <property name="Manufacturer" value="Phoenix Contact"/>
+      <property name="Notes" value="Wire off-board SW1 between pins 1 and 2; &gt;=3A DC. SW1 is included in purchasing BOM, not on PCB."/>
+      <property name="Sheetname" value="Power input and 3V3 regulator"/>
+      <property name="Sheetfile" value="power.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/Power input and 3V3 regulator/" tstamps="/ff06c821-0145-4c6e-b47d-9e83caf5af1c/"/>
+      <tstamps>a72e0e34-ea79-40ff-8e62-1ca53fe8ffd1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="L1">
+      <value>4.7uH / Isat&gt;=3A</value>
+      <footprint>Inductor_SMD:L_Bourns_SRN6045TA</footprint>
+      <description>Inductor</description>
+      <fields>
+        <field name="MPN">SRN6045TA-4R7M</field>
+        <field name="Manufacturer">Bourns</field>
+        <field name="LCSC">C2044594</field>
+        <field name="Preferred_Supplier">JLCPCB</field>
+        <field name="Notes">4.7uH, Irms 4.5A, Isat 6.8A; keep buck switching loop compact</field>
+        <field name="Footprint">Inductor_SMD:L_Bourns_SRN6045TA</field>
+        <field name="Datasheet"/>
+        <field name="Description">Inductor</field>
+      </fields>
+      <libsource lib="Device" part="L" description="Inductor"/>
+      <property name="MPN" value="SRN6045TA-4R7M"/>
+      <property name="Manufacturer" value="Bourns"/>
+      <property name="LCSC" value="C2044594"/>
+      <property name="Preferred_Supplier" value="JLCPCB"/>
+      <property name="Notes" value="4.7uH, Irms 4.5A, Isat 6.8A; keep buck switching loop compact"/>
+      <property name="Sheetname" value="Power input and 3V3 regulator"/>
+      <property name="Sheetfile" value="power.kicad_sch"/>
+      <property name="ki_keywords" value="inductor choke coil reactor magnetic"/>
+      <property name="ki_fp_filters" value="Choke_* *Coil* Inductor_* L_*"/>
+      <sheetpath names="/Power input and 3V3 regulator/" tstamps="/ff06c821-0145-4c6e-b47d-9e83caf5af1c/"/>
+      <tstamps>d4b1f1e4-d02d-41ec-8be8-fbfed2b73810</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q1">
+      <value>DMP3010LK3-13</value>
+      <footprint>Package_TO_SOT_SMD:TO-252-2</footprint>
+      <description>P-MOSFET transistor, gate/drain/source</description>
+      <fields>
+        <field name="MPN">DMP3010LK3-13</field>
+        <field name="Manufacturer">Diodes Incorporated</field>
+        <field name="LCSC">C154730</field>
+        <field name="DigiKey_PN">DMP3010LK3-13DICT-ND</field>
+        <field name="Footprint">Package_TO_SOT_SMD:TO-252-2</field>
+        <field name="Datasheet"/>
+        <field name="Description">P-MOSFET transistor, gate/drain/source</field>
+      </fields>
+      <libsource lib="Transistor_FET" part="Q_PMOS_GDS" description="P-MOSFET transistor, gate/drain/source"/>
+      <property name="MPN" value="DMP3010LK3-13"/>
+      <property name="Manufacturer" value="Diodes Incorporated"/>
+      <property name="LCSC" value="C154730"/>
+      <property name="DigiKey_PN" value="DMP3010LK3-13DICT-ND"/>
+      <property name="Sheetname" value="Power input and 3V3 regulator"/>
+      <property name="Sheetfile" value="power.kicad_sch"/>
+      <property name="ki_keywords" value="transistor PMOS P-MOS P-MOSFET"/>
+      <sheetpath names="/Power input and 3V3 regulator/" tstamps="/ff06c821-0145-4c6e-b47d-9e83caf5af1c/"/>
+      <tstamps>adb790e4-a09f-4321-a3a4-a6bdac411e83</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R1">
+      <value>100k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="MPN">RC0603FR-07100KL</field>
+        <field name="Manufacturer">Yageo</field>
+        <field name="Tolerance">1%</field>
+        <field name="Power">0.1W</field>
+        <field name="Preferred_Supplier">DigiKey / JLC equivalent</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="RC0603FR-07100KL"/>
+      <property name="Manufacturer" value="Yageo"/>
+      <property name="Tolerance" value="1%"/>
+      <property name="Power" value="0.1W"/>
+      <property name="Preferred_Supplier" value="DigiKey / JLC equivalent"/>
+      <property name="Sheetname" value="Power input and 3V3 regulator"/>
+      <property name="Sheetfile" value="power.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Power input and 3V3 regulator/" tstamps="/ff06c821-0145-4c6e-b47d-9e83caf5af1c/"/>
+      <tstamps>32b69847-f109-4c98-bd91-f4604c05e9ef</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW1">
+      <value>POWER / LATCHING / OFFBOARD</value>
+      <datasheet>https://www.e-switch.com/wp-content/uploads/2022/05/PB400.pdf</datasheet>
+      <description>External latching power pushbutton; one pole of PB400EEQR1BLK DPST. Off-board wiring only.</description>
+      <fields>
+        <field name="MPN">PB400EEQR1BLK</field>
+        <field name="Manufacturer">E-Switch</field>
+        <field name="Assembly">OFFBOARD - wire to J2</field>
+        <field name="Notes">Use one isolated pole of the DPST 3A/30VDC latching switch; verify its mechanical mounting.</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">https://www.e-switch.com/wp-content/uploads/2022/05/PB400.pdf</field>
+        <field name="Description">External latching power pushbutton; one pole of PB400EEQR1BLK DPST. Off-board wiring only.</field>
+      </fields>
+      <libsource lib="SoundMachine" part="Offboard_Power_Button" description="External latching power pushbutton; one pole of PB400EEQR1BLK DPST. Off-board wiring only."/>
+      <property name="MPN" value="PB400EEQR1BLK"/>
+      <property name="Manufacturer" value="E-Switch"/>
+      <property name="Assembly" value="OFFBOARD - wire to J2"/>
+      <property name="Notes" value="Use one isolated pole of the DPST 3A/30VDC latching switch; verify its mechanical mounting."/>
+      <property name="Sheetname" value="Power input and 3V3 regulator"/>
+      <property name="Sheetfile" value="power.kicad_sch"/>
+      <property name="exclude_from_board"/>
+      <property name="exclude_from_pos_files"/>
+      <sheetpath names="/Power input and 3V3 regulator/" tstamps="/ff06c821-0145-4c6e-b47d-9e83caf5af1c/"/>
+      <tstamps>a520c459-4e98-411d-bf6e-0fce3de05fb9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U2">
+      <value>AP63203WU-7 / 3V3 2A</value>
+      <footprint>Package_TO_SOT_SMD:TSOT-23-6</footprint>
+      <datasheet>https://www.diodes.com/assets/Datasheets/AP63200-AP63201-AP63203-AP63205.pdf</datasheet>
+      <description>2A, 1.1MHz Buck DC/DC Converter, fixed 3.3V output voltage, TSOT-23-6</description>
+      <fields>
+        <field name="MPN">AP63203WU-7</field>
+        <field name="Manufacturer">Diodes Incorporated</field>
+        <field name="LCSC">C780769</field>
+        <field name="Preferred_Supplier">JLCPCB</field>
+        <field name="Source_URL">https://jlcpcb.com/partdetail/DiodesIncorporated-AP63203WU7/C780769</field>
+        <field name="Footprint">Package_TO_SOT_SMD:TSOT-23-6</field>
+        <field name="Datasheet">https://www.diodes.com/assets/Datasheets/AP63200-AP63201-AP63203-AP63205.pdf</field>
+        <field name="Description">2A, 1.1MHz Buck DC/DC Converter, fixed 3.3V output voltage, TSOT-23-6</field>
+      </fields>
+      <libsource lib="Regulator_Switching" part="AP63203WU" description="2A, 1.1MHz Buck DC/DC Converter, fixed 3.3V output voltage, TSOT-23-6"/>
+      <property name="MPN" value="AP63203WU-7"/>
+      <property name="Manufacturer" value="Diodes Incorporated"/>
+      <property name="LCSC" value="C780769"/>
+      <property name="Preferred_Supplier" value="JLCPCB"/>
+      <property name="Source_URL" value="https://jlcpcb.com/partdetail/DiodesIncorporated-AP63203WU7/C780769"/>
+      <property name="Sheetname" value="Power input and 3V3 regulator"/>
+      <property name="Sheetfile" value="power.kicad_sch"/>
+      <property name="ki_keywords" value="2A Buck DC/DC"/>
+      <property name="ki_fp_filters" value="TSOT?23*"/>
+      <sheetpath names="/Power input and 3V3 regulator/" tstamps="/ff06c821-0145-4c6e-b47d-9e83caf5af1c/"/>
+      <tstamps>6e892df1-0297-4a9d-8d5e-22571eb6eb3e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="3"/>
+            <pin num="2"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C10">
+      <value>10u / 10V</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="MPN">GRM21BR61A106KE19L</field>
+        <field name="Manufacturer">Murata</field>
+        <field name="Voltage">10V</field>
+        <field name="Dielectric">X5R</field>
+        <field name="Preferred_Supplier">DigiKey</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="GRM21BR61A106KE19L"/>
+      <property name="Manufacturer" value="Murata"/>
+      <property name="Voltage" value="10V"/>
+      <property name="Dielectric" value="X5R"/>
+      <property name="Preferred_Supplier" value="DigiKey"/>
+      <property name="Sheetname" value="ESP32-S3 and USB programming"/>
+      <property name="Sheetfile" value="mcu_usb.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/ESP32-S3 and USB programming/" tstamps="/3ba17a65-8e33-4ce8-af80-251b7aab493e/"/>
+      <tstamps>b5f31ba3-8144-4507-abdd-d98ba75b433e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C11">
+      <value>100n / 16V</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="MPN">GRM188R71C104KA01D</field>
+        <field name="Manufacturer">Murata</field>
+        <field name="Voltage">16V</field>
+        <field name="Dielectric">X7R</field>
+        <field name="Preferred_Supplier">DigiKey</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="GRM188R71C104KA01D"/>
+      <property name="Manufacturer" value="Murata"/>
+      <property name="Voltage" value="16V"/>
+      <property name="Dielectric" value="X7R"/>
+      <property name="Preferred_Supplier" value="DigiKey"/>
+      <property name="Sheetname" value="ESP32-S3 and USB programming"/>
+      <property name="Sheetfile" value="mcu_usb.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/ESP32-S3 and USB programming/" tstamps="/3ba17a65-8e33-4ce8-af80-251b7aab493e/"/>
+      <tstamps>4d1f761d-4e0b-4c74-a31b-e88bb2555938</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C12">
+      <value>1u / 10V</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="MPN">GRM188R71A105KA61D</field>
+        <field name="Manufacturer">Murata</field>
+        <field name="Voltage">10V</field>
+        <field name="Dielectric">X7R</field>
+        <field name="Preferred_Supplier">DigiKey</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="GRM188R71A105KA61D"/>
+      <property name="Manufacturer" value="Murata"/>
+      <property name="Voltage" value="10V"/>
+      <property name="Dielectric" value="X7R"/>
+      <property name="Preferred_Supplier" value="DigiKey"/>
+      <property name="Sheetname" value="ESP32-S3 and USB programming"/>
+      <property name="Sheetfile" value="mcu_usb.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/ESP32-S3 and USB programming/" tstamps="/3ba17a65-8e33-4ce8-af80-251b7aab493e/"/>
+      <tstamps>0c64b524-5b37-40c8-9ed3-cba5dbff25f0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C13">
+      <value>100n / 16V</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="MPN">GRM188R71C104KA01D</field>
+        <field name="Manufacturer">Murata</field>
+        <field name="Voltage">16V</field>
+        <field name="Dielectric">X7R</field>
+        <field name="Preferred_Supplier">DigiKey</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="GRM188R71C104KA01D"/>
+      <property name="Manufacturer" value="Murata"/>
+      <property name="Voltage" value="16V"/>
+      <property name="Dielectric" value="X7R"/>
+      <property name="Preferred_Supplier" value="DigiKey"/>
+      <property name="Sheetname" value="ESP32-S3 and USB programming"/>
+      <property name="Sheetfile" value="mcu_usb.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/ESP32-S3 and USB programming/" tstamps="/3ba17a65-8e33-4ce8-af80-251b7aab493e/"/>
+      <tstamps>76ed63be-05cf-40bc-b321-4b1474463ee2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C14">
+      <value>10n / 50V</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="MPN">GRM188R71H103KA01D</field>
+        <field name="Manufacturer">Murata</field>
+        <field name="Voltage">50V</field>
+        <field name="Dielectric">X7R</field>
+        <field name="Preferred_Supplier">DigiKey</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="GRM188R71H103KA01D"/>
+      <property name="Manufacturer" value="Murata"/>
+      <property name="Voltage" value="50V"/>
+      <property name="Dielectric" value="X7R"/>
+      <property name="Preferred_Supplier" value="DigiKey"/>
+      <property name="Sheetname" value="ESP32-S3 and USB programming"/>
+      <property name="Sheetfile" value="mcu_usb.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/ESP32-S3 and USB programming/" tstamps="/3ba17a65-8e33-4ce8-af80-251b7aab493e/"/>
+      <tstamps>f442944e-7f42-497c-9290-671af859f12a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J3">
+      <value>USB4105-GF-A / PROGRAM</value>
+      <footprint>Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal</footprint>
+      <datasheet>https://www.usb.org/sites/default/files/documents/usb_type-c.zip</datasheet>
+      <description>USB 2.0-only 16P Type-C Receptacle connector</description>
+      <fields>
+        <field name="MPN">USB4105-GF-A</field>
+        <field name="Manufacturer">GCT</field>
+        <field name="Notes">USB data only. External 5V input must be on. USB VBUS never joins main 5V rail.</field>
+        <field name="Footprint">Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal</field>
+        <field name="Datasheet">https://www.usb.org/sites/default/files/documents/usb_type-c.zip</field>
+        <field name="Description">USB 2.0-only 16P Type-C Receptacle connector</field>
+      </fields>
+      <libsource lib="Connector" part="USB_C_Receptacle_USB2.0_16P" description="USB 2.0-only 16P Type-C Receptacle connector"/>
+      <property name="MPN" value="USB4105-GF-A"/>
+      <property name="Manufacturer" value="GCT"/>
+      <property name="Notes" value="USB data only. External 5V input must be on. USB VBUS never joins main 5V rail."/>
+      <property name="Sheetname" value="ESP32-S3 and USB programming"/>
+      <property name="Sheetfile" value="mcu_usb.kicad_sch"/>
+      <property name="ki_keywords" value="usb universal serial bus type-C USB2.0"/>
+      <property name="ki_fp_filters" value="USB*C*Receptacle*"/>
+      <sheetpath names="/ESP32-S3 and USB programming/" tstamps="/3ba17a65-8e33-4ce8-af80-251b7aab493e/"/>
+      <tstamps>06eac801-a107-4537-ae1d-b34da72334a5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="SH"/>
+            <pin num="B1"/>
+            <pin num="B12"/>
+            <pin num="A1"/>
+            <pin num="A12"/>
+            <pin num="A9"/>
+            <pin num="B4"/>
+            <pin num="B9"/>
+            <pin num="A4"/>
+            <pin num="A5"/>
+            <pin num="B5"/>
+            <pin num="A7"/>
+            <pin num="B7"/>
+            <pin num="A6"/>
+            <pin num="B6"/>
+            <pin num="A8"/>
+            <pin num="B8"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J4">
+      <value>UART SERVICE 3V3 ONLY</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Horizontal</footprint>
+      <description>Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <fields>
+        <field name="MPN">TSW-104-07-G-S-RA</field>
+        <field name="Manufacturer">Samtec</field>
+        <field name="Notes">Right-angle service header, facing left. Pins 1-4: GND, MCU TX, MCU RX, 3V3; top-to-bottom on PCB: 3V3, RX, TX, GND. Do not power board through this header.</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <libsource lib="Connector_Generic" part="Conn_01x04" description="Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="MPN" value="TSW-104-07-G-S-RA"/>
+      <property name="Manufacturer" value="Samtec"/>
+      <property name="Notes" value="Right-angle service header, facing left. Pins 1-4: GND, MCU TX, MCU RX, 3V3; top-to-bottom on PCB: 3V3, RX, TX, GND. Do not power board through this header."/>
+      <property name="Sheetname" value="ESP32-S3 and USB programming"/>
+      <property name="Sheetfile" value="mcu_usb.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/ESP32-S3 and USB programming/" tstamps="/3ba17a65-8e33-4ce8-af80-251b7aab493e/"/>
+      <tstamps>b537e119-eb40-42c4-bb8a-7dd10544046b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R10">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="MPN">RC0603FR-0710KL</field>
+        <field name="Manufacturer">Yageo</field>
+        <field name="Tolerance">1%</field>
+        <field name="Power">0.1W</field>
+        <field name="Preferred_Supplier">DigiKey / JLC equivalent</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="RC0603FR-0710KL"/>
+      <property name="Manufacturer" value="Yageo"/>
+      <property name="Tolerance" value="1%"/>
+      <property name="Power" value="0.1W"/>
+      <property name="Preferred_Supplier" value="DigiKey / JLC equivalent"/>
+      <property name="Sheetname" value="ESP32-S3 and USB programming"/>
+      <property name="Sheetfile" value="mcu_usb.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/ESP32-S3 and USB programming/" tstamps="/3ba17a65-8e33-4ce8-af80-251b7aab493e/"/>
+      <tstamps>e7760d4a-8b06-4f6c-bbd9-b1b54067b5ca</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R11">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="MPN">RC0603FR-0710KL</field>
+        <field name="Manufacturer">Yageo</field>
+        <field name="Tolerance">1%</field>
+        <field name="Power">0.1W</field>
+        <field name="Preferred_Supplier">DigiKey / JLC equivalent</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="RC0603FR-0710KL"/>
+      <property name="Manufacturer" value="Yageo"/>
+      <property name="Tolerance" value="1%"/>
+      <property name="Power" value="0.1W"/>
+      <property name="Preferred_Supplier" value="DigiKey / JLC equivalent"/>
+      <property name="Sheetname" value="ESP32-S3 and USB programming"/>
+      <property name="Sheetfile" value="mcu_usb.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/ESP32-S3 and USB programming/" tstamps="/3ba17a65-8e33-4ce8-af80-251b7aab493e/"/>
+      <tstamps>9837dcfb-6289-4c5d-ac34-753124d742ed</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R12">
+      <value>5.1k 1%</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="MPN">RC0603FR-075K1L</field>
+        <field name="Manufacturer">Yageo</field>
+        <field name="Tolerance">1%</field>
+        <field name="Power">0.1W</field>
+        <field name="Preferred_Supplier">DigiKey / JLC equivalent</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="RC0603FR-075K1L"/>
+      <property name="Manufacturer" value="Yageo"/>
+      <property name="Tolerance" value="1%"/>
+      <property name="Power" value="0.1W"/>
+      <property name="Preferred_Supplier" value="DigiKey / JLC equivalent"/>
+      <property name="Sheetname" value="ESP32-S3 and USB programming"/>
+      <property name="Sheetfile" value="mcu_usb.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/ESP32-S3 and USB programming/" tstamps="/3ba17a65-8e33-4ce8-af80-251b7aab493e/"/>
+      <tstamps>bc4c1b58-3a24-4db7-908d-5ad7432f66dd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R13">
+      <value>5.1k 1%</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="MPN">RC0603FR-075K1L</field>
+        <field name="Manufacturer">Yageo</field>
+        <field name="Tolerance">1%</field>
+        <field name="Power">0.1W</field>
+        <field name="Preferred_Supplier">DigiKey / JLC equivalent</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="RC0603FR-075K1L"/>
+      <property name="Manufacturer" value="Yageo"/>
+      <property name="Tolerance" value="1%"/>
+      <property name="Power" value="0.1W"/>
+      <property name="Preferred_Supplier" value="DigiKey / JLC equivalent"/>
+      <property name="Sheetname" value="ESP32-S3 and USB programming"/>
+      <property name="Sheetfile" value="mcu_usb.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/ESP32-S3 and USB programming/" tstamps="/3ba17a65-8e33-4ce8-af80-251b7aab493e/"/>
+      <tstamps>5508c5b5-a7c6-45bf-ae0d-663870cad9e0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R14">
+      <value>22</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="MPN">RC0603FR-0722RL</field>
+        <field name="Manufacturer">Yageo</field>
+        <field name="Tolerance">1%</field>
+        <field name="Power">0.1W</field>
+        <field name="Preferred_Supplier">DigiKey / JLC equivalent</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="RC0603FR-0722RL"/>
+      <property name="Manufacturer" value="Yageo"/>
+      <property name="Tolerance" value="1%"/>
+      <property name="Power" value="0.1W"/>
+      <property name="Preferred_Supplier" value="DigiKey / JLC equivalent"/>
+      <property name="Sheetname" value="ESP32-S3 and USB programming"/>
+      <property name="Sheetfile" value="mcu_usb.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/ESP32-S3 and USB programming/" tstamps="/3ba17a65-8e33-4ce8-af80-251b7aab493e/"/>
+      <tstamps>cacdc8ee-ace0-4d96-8ed8-0afcb9976937</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R15">
+      <value>22</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="MPN">RC0603FR-0722RL</field>
+        <field name="Manufacturer">Yageo</field>
+        <field name="Tolerance">1%</field>
+        <field name="Power">0.1W</field>
+        <field name="Preferred_Supplier">DigiKey / JLC equivalent</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="RC0603FR-0722RL"/>
+      <property name="Manufacturer" value="Yageo"/>
+      <property name="Tolerance" value="1%"/>
+      <property name="Power" value="0.1W"/>
+      <property name="Preferred_Supplier" value="DigiKey / JLC equivalent"/>
+      <property name="Sheetname" value="ESP32-S3 and USB programming"/>
+      <property name="Sheetfile" value="mcu_usb.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/ESP32-S3 and USB programming/" tstamps="/3ba17a65-8e33-4ce8-af80-251b7aab493e/"/>
+      <tstamps>6ae95440-b168-4c48-a6ba-328a1c3118ca</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R16">
+      <value>100k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="MPN">RC0603FR-07100KL</field>
+        <field name="Manufacturer">Yageo</field>
+        <field name="Tolerance">1%</field>
+        <field name="Power">0.1W</field>
+        <field name="Preferred_Supplier">DigiKey / JLC equivalent</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="RC0603FR-07100KL"/>
+      <property name="Manufacturer" value="Yageo"/>
+      <property name="Tolerance" value="1%"/>
+      <property name="Power" value="0.1W"/>
+      <property name="Preferred_Supplier" value="DigiKey / JLC equivalent"/>
+      <property name="Sheetname" value="ESP32-S3 and USB programming"/>
+      <property name="Sheetfile" value="mcu_usb.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/ESP32-S3 and USB programming/" tstamps="/3ba17a65-8e33-4ce8-af80-251b7aab493e/"/>
+      <tstamps>bd78e120-f1c8-4de5-9f31-3a99e748e50a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R17">
+      <value>150k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="MPN">RC0603FR-07150KL</field>
+        <field name="Manufacturer">Yageo</field>
+        <field name="Tolerance">1%</field>
+        <field name="Power">0.1W</field>
+        <field name="Preferred_Supplier">DigiKey / JLC equivalent</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="RC0603FR-07150KL"/>
+      <property name="Manufacturer" value="Yageo"/>
+      <property name="Tolerance" value="1%"/>
+      <property name="Power" value="0.1W"/>
+      <property name="Preferred_Supplier" value="DigiKey / JLC equivalent"/>
+      <property name="Sheetname" value="ESP32-S3 and USB programming"/>
+      <property name="Sheetfile" value="mcu_usb.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/ESP32-S3 and USB programming/" tstamps="/3ba17a65-8e33-4ce8-af80-251b7aab493e/"/>
+      <tstamps>bbb9f115-fc53-4998-b999-24b78fbd8a01</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW6">
+      <value>RESET</value>
+      <footprint>Button_Switch_THT:SW_PUSH_6mm</footprint>
+      <description>Push button switch, generic, two pins</description>
+      <fields>
+        <field name="MPN">B3F-1000</field>
+        <field name="Manufacturer">Omron</field>
+        <field name="Footprint">Button_Switch_THT:SW_PUSH_6mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Push button switch, generic, two pins</field>
+      </fields>
+      <libsource lib="Switch" part="SW_Push" description="Push button switch, generic, two pins"/>
+      <property name="MPN" value="B3F-1000"/>
+      <property name="Manufacturer" value="Omron"/>
+      <property name="Sheetname" value="ESP32-S3 and USB programming"/>
+      <property name="Sheetfile" value="mcu_usb.kicad_sch"/>
+      <property name="ki_keywords" value="switch normally-open pushbutton push-button"/>
+      <sheetpath names="/ESP32-S3 and USB programming/" tstamps="/3ba17a65-8e33-4ce8-af80-251b7aab493e/"/>
+      <tstamps>a5001229-f017-4bbf-9302-9971b33848cb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW7">
+      <value>BOOT</value>
+      <footprint>Button_Switch_THT:SW_PUSH_6mm</footprint>
+      <description>Push button switch, generic, two pins</description>
+      <fields>
+        <field name="MPN">B3F-1000</field>
+        <field name="Manufacturer">Omron</field>
+        <field name="Footprint">Button_Switch_THT:SW_PUSH_6mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Push button switch, generic, two pins</field>
+      </fields>
+      <libsource lib="Switch" part="SW_Push" description="Push button switch, generic, two pins"/>
+      <property name="MPN" value="B3F-1000"/>
+      <property name="Manufacturer" value="Omron"/>
+      <property name="Sheetname" value="ESP32-S3 and USB programming"/>
+      <property name="Sheetfile" value="mcu_usb.kicad_sch"/>
+      <property name="ki_keywords" value="switch normally-open pushbutton push-button"/>
+      <sheetpath names="/ESP32-S3 and USB programming/" tstamps="/3ba17a65-8e33-4ce8-af80-251b7aab493e/"/>
+      <tstamps>e1a30036-8682-4f33-b689-50571e143f1d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U1">
+      <value>ESP32-S3-WROOM-1-N16R8</value>
+      <footprint>SoundMachine:ESP32-S3-WROOM-1_NoViaInPad</footprint>
+      <datasheet>https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf</datasheet>
+      <description>RF Module, ESP32-S3 SoC, Wi-Fi 802.11b/g/n, Bluetooth, BLE, 32-bit, 3.3V, onboard antenna, SMD</description>
+      <fields>
+        <field name="MPN">ESP32-S3-WROOM-1-N16R8</field>
+        <field name="Manufacturer">Espressif Systems</field>
+        <field name="LCSC">C2913202</field>
+        <field name="Preferred_Supplier">JLCPCB</field>
+        <field name="Source_URL">https://jlcpcb.com/partdetail/C2913202</field>
+        <field name="Notes">16MB flash / 8MB octal PSRAM / internal 40MHz crystal. N16R2 is same-footprint DigiKey alternative; change firmware PSRAM mode.</field>
+        <field name="Footprint">SoundMachine:ESP32-S3-WROOM-1_NoViaInPad</field>
+        <field name="Datasheet">https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf</field>
+        <field name="Description">RF Module, ESP32-S3 SoC, Wi-Fi 802.11b/g/n, Bluetooth, BLE, 32-bit, 3.3V, onboard antenna, SMD</field>
+      </fields>
+      <libsource lib="RF_Module" part="ESP32-S3-WROOM-1" description="RF Module, ESP32-S3 SoC, Wi-Fi 802.11b/g/n, Bluetooth, BLE, 32-bit, 3.3V, onboard antenna, SMD"/>
+      <property name="MPN" value="ESP32-S3-WROOM-1-N16R8"/>
+      <property name="Manufacturer" value="Espressif Systems"/>
+      <property name="LCSC" value="C2913202"/>
+      <property name="Preferred_Supplier" value="JLCPCB"/>
+      <property name="Source_URL" value="https://jlcpcb.com/partdetail/C2913202"/>
+      <property name="Notes" value="16MB flash / 8MB octal PSRAM / internal 40MHz crystal. N16R2 is same-footprint DigiKey alternative; change firmware PSRAM mode."/>
+      <property name="Sheetname" value="ESP32-S3 and USB programming"/>
+      <property name="Sheetfile" value="mcu_usb.kicad_sch"/>
+      <property name="ki_keywords" value="RF Radio BT ESP ESP32-S3 Espressif onboard PCB antenna"/>
+      <property name="ki_fp_filters" value="ESP32?S3?WROOM?1*"/>
+      <sheetpath names="/ESP32-S3 and USB programming/" tstamps="/3ba17a65-8e33-4ce8-af80-251b7aab493e/"/>
+      <tstamps>b624bf05-1c1b-421d-967e-24aea5844a8f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="3"/>
+            <pin num="27"/>
+            <pin num="39"/>
+            <pin num="38"/>
+            <pin num="15"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="12"/>
+            <pin num="17"/>
+            <pin num="18"/>
+            <pin num="19"/>
+            <pin num="20"/>
+            <pin num="21"/>
+            <pin num="22"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="2"/>
+            <pin num="41"/>
+            <pin num="40"/>
+            <pin num="1"/>
+            <pin num="37"/>
+            <pin num="36"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="23"/>
+            <pin num="28"/>
+            <pin num="29"/>
+            <pin num="30"/>
+            <pin num="31"/>
+            <pin num="32"/>
+            <pin num="33"/>
+            <pin num="34"/>
+            <pin num="35"/>
+            <pin num="26"/>
+            <pin num="16"/>
+            <pin num="24"/>
+            <pin num="25"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U5">
+      <value>USBLC6-2SC6</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-6</footprint>
+      <datasheet>https://www.st.com/resource/en/datasheet/usblc6-2.pdf</datasheet>
+      <description>Very low capacitance ESD protection diode, 2 data-line, SOT-23-6</description>
+      <fields>
+        <field name="MPN">USBLC6-2SC6</field>
+        <field name="Manufacturer">STMicroelectronics</field>
+        <field name="DigiKey_PN">497-5235-1-ND</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-6</field>
+        <field name="Datasheet">https://www.st.com/resource/en/datasheet/usblc6-2.pdf</field>
+        <field name="Description">Very low capacitance ESD protection diode, 2 data-line, SOT-23-6</field>
+      </fields>
+      <libsource lib="Power_Protection" part="USBLC6-2SC6" description="Very low capacitance ESD protection diode, 2 data-line, SOT-23-6"/>
+      <property name="MPN" value="USBLC6-2SC6"/>
+      <property name="Manufacturer" value="STMicroelectronics"/>
+      <property name="DigiKey_PN" value="497-5235-1-ND"/>
+      <property name="Sheetname" value="ESP32-S3 and USB programming"/>
+      <property name="Sheetfile" value="mcu_usb.kicad_sch"/>
+      <property name="ki_keywords" value="usb ethernet video"/>
+      <property name="ki_fp_filters" value="SOT?23*"/>
+      <sheetpath names="/ESP32-S3 and USB programming/" tstamps="/3ba17a65-8e33-4ce8-af80-251b7aab493e/"/>
+      <tstamps>d2749237-33a2-4b30-bbe8-a0763f223570</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="5"/>
+            <pin num="2"/>
+            <pin num="6"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C30">
+      <value>100n / 16V</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="MPN">GRM188R71C104KA01D</field>
+        <field name="Manufacturer">Murata</field>
+        <field name="Voltage">16V</field>
+        <field name="Dielectric">X7R</field>
+        <field name="Preferred_Supplier">DigiKey</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="GRM188R71C104KA01D"/>
+      <property name="Manufacturer" value="Murata"/>
+      <property name="Voltage" value="16V"/>
+      <property name="Dielectric" value="X7R"/>
+      <property name="Preferred_Supplier" value="DigiKey"/>
+      <property name="Sheetname" value="I2S amplifier and microSD"/>
+      <property name="Sheetfile" value="audio_sd.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/I2S amplifier and microSD/" tstamps="/25ab0b1d-72f7-4de7-a947-590b7edeb4ce/"/>
+      <tstamps>2e8f5b74-4d7b-48c7-b628-0d9ada110f15</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C31">
+      <value>10u / 10V</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="MPN">GRM21BR61A106KE19L</field>
+        <field name="Manufacturer">Murata</field>
+        <field name="Voltage">10V</field>
+        <field name="Dielectric">X5R</field>
+        <field name="Preferred_Supplier">DigiKey</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="GRM21BR61A106KE19L"/>
+      <property name="Manufacturer" value="Murata"/>
+      <property name="Voltage" value="10V"/>
+      <property name="Dielectric" value="X5R"/>
+      <property name="Preferred_Supplier" value="DigiKey"/>
+      <property name="Sheetname" value="I2S amplifier and microSD"/>
+      <property name="Sheetfile" value="audio_sd.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/I2S amplifier and microSD/" tstamps="/25ab0b1d-72f7-4de7-a947-590b7edeb4ce/"/>
+      <tstamps>baf31f9e-6ffd-4246-8349-f92bde192132</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C32">
+      <value>100u / 16V</value>
+      <footprint>Capacitor_SMD:CP_Elec_6.3x5.8</footprint>
+      <description>Polarized capacitor</description>
+      <fields>
+        <field name="MPN">EEE-FK1C101P</field>
+        <field name="Manufacturer">Panasonic</field>
+        <field name="Voltage">16V</field>
+        <field name="Dielectric">Aluminum</field>
+        <field name="Preferred_Supplier">DigiKey</field>
+        <field name="Footprint">Capacitor_SMD:CP_Elec_6.3x5.8</field>
+        <field name="Datasheet"/>
+        <field name="Description">Polarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C_Polarized" description="Polarized capacitor"/>
+      <property name="MPN" value="EEE-FK1C101P"/>
+      <property name="Manufacturer" value="Panasonic"/>
+      <property name="Voltage" value="16V"/>
+      <property name="Dielectric" value="Aluminum"/>
+      <property name="Preferred_Supplier" value="DigiKey"/>
+      <property name="Sheetname" value="I2S amplifier and microSD"/>
+      <property name="Sheetfile" value="audio_sd.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="CP_*"/>
+      <sheetpath names="/I2S amplifier and microSD/" tstamps="/25ab0b1d-72f7-4de7-a947-590b7edeb4ce/"/>
+      <tstamps>a1f7dd6d-317e-4140-8a92-06b85187d93b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C33">
+      <value>10u / 10V</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="MPN">GRM21BR61A106KE19L</field>
+        <field name="Manufacturer">Murata</field>
+        <field name="Voltage">10V</field>
+        <field name="Dielectric">X5R</field>
+        <field name="Preferred_Supplier">DigiKey</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="GRM21BR61A106KE19L"/>
+      <property name="Manufacturer" value="Murata"/>
+      <property name="Voltage" value="10V"/>
+      <property name="Dielectric" value="X5R"/>
+      <property name="Preferred_Supplier" value="DigiKey"/>
+      <property name="Sheetname" value="I2S amplifier and microSD"/>
+      <property name="Sheetfile" value="audio_sd.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/I2S amplifier and microSD/" tstamps="/25ab0b1d-72f7-4de7-a947-590b7edeb4ce/"/>
+      <tstamps>ff58a72d-2f7a-4f8d-8e81-ff6bb5bd0e7e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C34">
+      <value>100n / 16V</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="MPN">GRM188R71C104KA01D</field>
+        <field name="Manufacturer">Murata</field>
+        <field name="Voltage">16V</field>
+        <field name="Dielectric">X7R</field>
+        <field name="Preferred_Supplier">DigiKey</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="GRM188R71C104KA01D"/>
+      <property name="Manufacturer" value="Murata"/>
+      <property name="Voltage" value="16V"/>
+      <property name="Dielectric" value="X7R"/>
+      <property name="Preferred_Supplier" value="DigiKey"/>
+      <property name="Sheetname" value="I2S amplifier and microSD"/>
+      <property name="Sheetfile" value="audio_sd.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/I2S amplifier and microSD/" tstamps="/25ab0b1d-72f7-4de7-a947-590b7edeb4ce/"/>
+      <tstamps>3f0e8156-b86f-41a8-9b8e-6e24a4145e86</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J5">
+      <value>SPEAKER 4R / &gt;=3W</value>
+      <footprint>SoundMachine:JST_XH_S2B-XH-A_1x02_P2.50mm_Horizontal_Edge</footprint>
+      <description>Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <fields>
+        <field name="MPN">S2B-XH-A(LF)(SN)</field>
+        <field name="Manufacturer">JST</field>
+        <field name="Notes">Right-angle connector facing right, housing overhangs PCB. Bridge speaker output. Neither terminal is GND. Verify existing speaker rated power.</field>
+        <field name="Footprint">SoundMachine:JST_XH_S2B-XH-A_1x02_P2.50mm_Horizontal_Edge</field>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <libsource lib="Connector_Generic" part="Conn_01x02" description="Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="MPN" value="S2B-XH-A(LF)(SN)"/>
+      <property name="Manufacturer" value="JST"/>
+      <property name="Notes" value="Right-angle connector facing right, housing overhangs PCB. Bridge speaker output. Neither terminal is GND. Verify existing speaker rated power."/>
+      <property name="Sheetname" value="I2S amplifier and microSD"/>
+      <property name="Sheetfile" value="audio_sd.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/I2S amplifier and microSD/" tstamps="/25ab0b1d-72f7-4de7-a947-590b7edeb4ce/"/>
+      <tstamps>c6a85d83-9f51-42ae-9e90-6f749f98252c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J7">
+      <value>DM3AT-SF-PEJM5</value>
+      <footprint>Connector_Card:microSD_HC_Hirose_DM3AT-SF-PEJM5</footprint>
+      <datasheet>https://www.hirose.com/product/en/download_file/key_name/DM3/category/Catalog/doc_file_id/49662/?file_category_id=4&amp;item_id=195&amp;is_series=1</datasheet>
+      <description>Micro SD Card Socket with card detection pins</description>
+      <fields>
+        <field name="MPN">DM3AT-SF-PEJM5</field>
+        <field name="Manufacturer">Hirose</field>
+        <field name="DigiKey_PN">HR1964CT-ND</field>
+        <field name="Source_URL">https://www.digikey.com/en/products/detail/hirose-electric-co-ltd/DM3AT-SF-PEJM5/2533565</field>
+        <field name="Notes">DET_A/B is closed WITHOUT card, open WITH card; SD_DETECT high means inserted.</field>
+        <field name="Footprint">Connector_Card:microSD_HC_Hirose_DM3AT-SF-PEJM5</field>
+        <field name="Datasheet">https://www.hirose.com/product/en/download_file/key_name/DM3/category/Catalog/doc_file_id/49662/?file_category_id=4&amp;item_id=195&amp;is_series=1</field>
+        <field name="Description">Micro SD Card Socket with card detection pins</field>
+      </fields>
+      <libsource lib="Connector" part="Micro_SD_Card_Det_Hirose_DM3AT" description="Micro SD Card Socket with card detection pins"/>
+      <property name="MPN" value="DM3AT-SF-PEJM5"/>
+      <property name="Manufacturer" value="Hirose"/>
+      <property name="DigiKey_PN" value="HR1964CT-ND"/>
+      <property name="Source_URL" value="https://www.digikey.com/en/products/detail/hirose-electric-co-ltd/DM3AT-SF-PEJM5/2533565"/>
+      <property name="Notes" value="DET_A/B is closed WITHOUT card, open WITH card; SD_DETECT high means inserted."/>
+      <property name="Sheetname" value="I2S amplifier and microSD"/>
+      <property name="Sheetfile" value="audio_sd.kicad_sch"/>
+      <property name="ki_keywords" value="connector SD microsd"/>
+      <property name="ki_fp_filters" value="microSD*"/>
+      <sheetpath names="/I2S amplifier and microSD/" tstamps="/25ab0b1d-72f7-4de7-a947-590b7edeb4ce/"/>
+      <tstamps>103c2317-d84f-445b-a4f3-7c2ee9763bd4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="10"/>
+            <pin num="9"/>
+            <pin num="SH"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R30">
+      <value>100k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="MPN">RC0603FR-07100KL</field>
+        <field name="Manufacturer">Yageo</field>
+        <field name="Tolerance">1%</field>
+        <field name="Power">0.1W</field>
+        <field name="Preferred_Supplier">DigiKey / JLC equivalent</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="RC0603FR-07100KL"/>
+      <property name="Manufacturer" value="Yageo"/>
+      <property name="Tolerance" value="1%"/>
+      <property name="Power" value="0.1W"/>
+      <property name="Preferred_Supplier" value="DigiKey / JLC equivalent"/>
+      <property name="Sheetname" value="I2S amplifier and microSD"/>
+      <property name="Sheetfile" value="audio_sd.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/I2S amplifier and microSD/" tstamps="/25ab0b1d-72f7-4de7-a947-590b7edeb4ce/"/>
+      <tstamps>3a68ecd6-459f-475d-8f05-5140288b415d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R31">
+      <value>33</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="MPN">RC0603FR-0733RL</field>
+        <field name="Manufacturer">Yageo</field>
+        <field name="Tolerance">1%</field>
+        <field name="Power">0.1W</field>
+        <field name="Preferred_Supplier">DigiKey / JLC equivalent</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="RC0603FR-0733RL"/>
+      <property name="Manufacturer" value="Yageo"/>
+      <property name="Tolerance" value="1%"/>
+      <property name="Power" value="0.1W"/>
+      <property name="Preferred_Supplier" value="DigiKey / JLC equivalent"/>
+      <property name="Sheetname" value="I2S amplifier and microSD"/>
+      <property name="Sheetfile" value="audio_sd.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/I2S amplifier and microSD/" tstamps="/25ab0b1d-72f7-4de7-a947-590b7edeb4ce/"/>
+      <tstamps>482c9db5-bc0a-4194-9af3-074091c802d5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R32">
+      <value>33</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="MPN">RC0603FR-0733RL</field>
+        <field name="Manufacturer">Yageo</field>
+        <field name="Tolerance">1%</field>
+        <field name="Power">0.1W</field>
+        <field name="Preferred_Supplier">DigiKey / JLC equivalent</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="RC0603FR-0733RL"/>
+      <property name="Manufacturer" value="Yageo"/>
+      <property name="Tolerance" value="1%"/>
+      <property name="Power" value="0.1W"/>
+      <property name="Preferred_Supplier" value="DigiKey / JLC equivalent"/>
+      <property name="Sheetname" value="I2S amplifier and microSD"/>
+      <property name="Sheetfile" value="audio_sd.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/I2S amplifier and microSD/" tstamps="/25ab0b1d-72f7-4de7-a947-590b7edeb4ce/"/>
+      <tstamps>bcb57f00-9df4-487a-9242-6f1e91f55bf8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R33">
+      <value>33</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="MPN">RC0603FR-0733RL</field>
+        <field name="Manufacturer">Yageo</field>
+        <field name="Tolerance">1%</field>
+        <field name="Power">0.1W</field>
+        <field name="Preferred_Supplier">DigiKey / JLC equivalent</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="RC0603FR-0733RL"/>
+      <property name="Manufacturer" value="Yageo"/>
+      <property name="Tolerance" value="1%"/>
+      <property name="Power" value="0.1W"/>
+      <property name="Preferred_Supplier" value="DigiKey / JLC equivalent"/>
+      <property name="Sheetname" value="I2S amplifier and microSD"/>
+      <property name="Sheetfile" value="audio_sd.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/I2S amplifier and microSD/" tstamps="/25ab0b1d-72f7-4de7-a947-590b7edeb4ce/"/>
+      <tstamps>99ce1e10-6469-423b-a31f-4eba47a3d152</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R34">
+      <value>47k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="MPN">RC0603FR-0747KL</field>
+        <field name="Manufacturer">Yageo</field>
+        <field name="Tolerance">1%</field>
+        <field name="Power">0.1W</field>
+        <field name="Preferred_Supplier">DigiKey / JLC equivalent</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="RC0603FR-0747KL"/>
+      <property name="Manufacturer" value="Yageo"/>
+      <property name="Tolerance" value="1%"/>
+      <property name="Power" value="0.1W"/>
+      <property name="Preferred_Supplier" value="DigiKey / JLC equivalent"/>
+      <property name="Sheetname" value="I2S amplifier and microSD"/>
+      <property name="Sheetfile" value="audio_sd.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/I2S amplifier and microSD/" tstamps="/25ab0b1d-72f7-4de7-a947-590b7edeb4ce/"/>
+      <tstamps>ba11c6d3-16ca-4975-835a-a1011ab29a09</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R35">
+      <value>47k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="MPN">RC0603FR-0747KL</field>
+        <field name="Manufacturer">Yageo</field>
+        <field name="Tolerance">1%</field>
+        <field name="Power">0.1W</field>
+        <field name="Preferred_Supplier">DigiKey / JLC equivalent</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="RC0603FR-0747KL"/>
+      <property name="Manufacturer" value="Yageo"/>
+      <property name="Tolerance" value="1%"/>
+      <property name="Power" value="0.1W"/>
+      <property name="Preferred_Supplier" value="DigiKey / JLC equivalent"/>
+      <property name="Sheetname" value="I2S amplifier and microSD"/>
+      <property name="Sheetfile" value="audio_sd.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/I2S amplifier and microSD/" tstamps="/25ab0b1d-72f7-4de7-a947-590b7edeb4ce/"/>
+      <tstamps>1b0c7f71-e47c-457d-be5d-f74a576dfd33</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R36">
+      <value>47k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="MPN">RC0603FR-0747KL</field>
+        <field name="Manufacturer">Yageo</field>
+        <field name="Tolerance">1%</field>
+        <field name="Power">0.1W</field>
+        <field name="Preferred_Supplier">DigiKey / JLC equivalent</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="RC0603FR-0747KL"/>
+      <property name="Manufacturer" value="Yageo"/>
+      <property name="Tolerance" value="1%"/>
+      <property name="Power" value="0.1W"/>
+      <property name="Preferred_Supplier" value="DigiKey / JLC equivalent"/>
+      <property name="Sheetname" value="I2S amplifier and microSD"/>
+      <property name="Sheetfile" value="audio_sd.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/I2S amplifier and microSD/" tstamps="/25ab0b1d-72f7-4de7-a947-590b7edeb4ce/"/>
+      <tstamps>3ef885aa-37c5-4272-a714-b6b02f803276</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R37">
+      <value>47k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="MPN">RC0603FR-0747KL</field>
+        <field name="Manufacturer">Yageo</field>
+        <field name="Tolerance">1%</field>
+        <field name="Power">0.1W</field>
+        <field name="Preferred_Supplier">DigiKey / JLC equivalent</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="RC0603FR-0747KL"/>
+      <property name="Manufacturer" value="Yageo"/>
+      <property name="Tolerance" value="1%"/>
+      <property name="Power" value="0.1W"/>
+      <property name="Preferred_Supplier" value="DigiKey / JLC equivalent"/>
+      <property name="Sheetname" value="I2S amplifier and microSD"/>
+      <property name="Sheetfile" value="audio_sd.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/I2S amplifier and microSD/" tstamps="/25ab0b1d-72f7-4de7-a947-590b7edeb4ce/"/>
+      <tstamps>b08b9ec0-02d4-4df4-a65e-0ad78f855b81</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R38">
+      <value>47k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="MPN">RC0603FR-0747KL</field>
+        <field name="Manufacturer">Yageo</field>
+        <field name="Tolerance">1%</field>
+        <field name="Power">0.1W</field>
+        <field name="Preferred_Supplier">DigiKey / JLC equivalent</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="RC0603FR-0747KL"/>
+      <property name="Manufacturer" value="Yageo"/>
+      <property name="Tolerance" value="1%"/>
+      <property name="Power" value="0.1W"/>
+      <property name="Preferred_Supplier" value="DigiKey / JLC equivalent"/>
+      <property name="Sheetname" value="I2S amplifier and microSD"/>
+      <property name="Sheetfile" value="audio_sd.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/I2S amplifier and microSD/" tstamps="/25ab0b1d-72f7-4de7-a947-590b7edeb4ce/"/>
+      <tstamps>e3448e28-e913-4393-b1af-3685d7b62859</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R39">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="MPN">RC0603FR-0710KL</field>
+        <field name="Manufacturer">Yageo</field>
+        <field name="Tolerance">1%</field>
+        <field name="Power">0.1W</field>
+        <field name="Preferred_Supplier">DigiKey / JLC equivalent</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="RC0603FR-0710KL"/>
+      <property name="Manufacturer" value="Yageo"/>
+      <property name="Tolerance" value="1%"/>
+      <property name="Power" value="0.1W"/>
+      <property name="Preferred_Supplier" value="DigiKey / JLC equivalent"/>
+      <property name="Sheetname" value="I2S amplifier and microSD"/>
+      <property name="Sheetfile" value="audio_sd.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/I2S amplifier and microSD/" tstamps="/25ab0b1d-72f7-4de7-a947-590b7edeb4ce/"/>
+      <tstamps>bc39cd42-01e2-4a2f-bf97-8031aa243d7b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R40">
+      <value>33</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="MPN">RC0603FR-0733RL</field>
+        <field name="Manufacturer">Yageo</field>
+        <field name="Tolerance">1%</field>
+        <field name="Power">0.1W</field>
+        <field name="Preferred_Supplier">DigiKey / JLC equivalent</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="RC0603FR-0733RL"/>
+      <property name="Manufacturer" value="Yageo"/>
+      <property name="Tolerance" value="1%"/>
+      <property name="Power" value="0.1W"/>
+      <property name="Preferred_Supplier" value="DigiKey / JLC equivalent"/>
+      <property name="Sheetname" value="I2S amplifier and microSD"/>
+      <property name="Sheetfile" value="audio_sd.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/I2S amplifier and microSD/" tstamps="/25ab0b1d-72f7-4de7-a947-590b7edeb4ce/"/>
+      <tstamps>e08fbd32-fb1d-4bc8-b822-4b5e27f13d31</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U3">
+      <value>MAX98357AETE+T</value>
+      <footprint>Package_DFN_QFN:TQFN-16-1EP_3x3mm_P0.5mm_EP1.23x1.23mm</footprint>
+      <datasheet>https://www.analog.com/media/en/technical-documentation/data-sheets/MAX98357A-MAX98357B.pdf</datasheet>
+      <description>Mono DAC with amplifier, I2S, PCM, TDM, 32-bit, 96khz, 3.2W, TQFP-16</description>
+      <fields>
+        <field name="MPN">MAX98357AETE+T</field>
+        <field name="Manufacturer">Analog Devices</field>
+        <field name="DigiKey_PN">MAX98357AETE+TCT-ND</field>
+        <field name="Source_URL">https://www.digikey.com/en/products/detail/analog-devices-inc-maxim-integrated/MAX98357AETE-T/4936122</field>
+        <field name="Notes">Exposed pad 17 must connect to GND. Gain strap GND = 12dB; SD_MODE driven high selects left channel. Firmware supplies mono on both channels.</field>
+        <field name="Footprint">Package_DFN_QFN:TQFN-16-1EP_3x3mm_P0.5mm_EP1.23x1.23mm</field>
+        <field name="Datasheet">https://www.analog.com/media/en/technical-documentation/data-sheets/MAX98357A-MAX98357B.pdf</field>
+        <field name="Description">Mono DAC with amplifier, I2S, PCM, TDM, 32-bit, 96khz, 3.2W, TQFP-16</field>
+      </fields>
+      <libsource lib="Audio" part="MAX98357A" description="Mono DAC with amplifier, I2S, PCM, TDM, 32-bit, 96khz, 3.2W, TQFP-16"/>
+      <property name="MPN" value="MAX98357AETE+T"/>
+      <property name="Manufacturer" value="Analog Devices"/>
+      <property name="DigiKey_PN" value="MAX98357AETE+TCT-ND"/>
+      <property name="Source_URL" value="https://www.digikey.com/en/products/detail/analog-devices-inc-maxim-integrated/MAX98357AETE-T/4936122"/>
+      <property name="Notes" value="Exposed pad 17 must connect to GND. Gain strap GND = 12dB; SD_MODE driven high selects left channel. Firmware supplies mono on both channels."/>
+      <property name="Sheetname" value="I2S amplifier and microSD"/>
+      <property name="Sheetfile" value="audio_sd.kicad_sch"/>
+      <property name="ki_keywords" value="pcm tdm i2s left-justified amplifier audio dac"/>
+      <property name="ki_fp_filters" value="TQFN*3x3mm*P0.5mm*EP1.23x1.23mm*"/>
+      <sheetpath names="/I2S amplifier and microSD/" tstamps="/25ab0b1d-72f7-4de7-a947-590b7edeb4ce/"/>
+      <tstamps>6c7d2771-6a84-4c6f-99bb-2e5387d1b3d2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="16"/>
+            <pin num="14"/>
+            <pin num="4"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="15"/>
+            <pin num="11"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="17"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="9"/>
+            <pin num="10"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C50">
+      <value>100n / 16V</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="MPN">GRM188R71C104KA01D</field>
+        <field name="Manufacturer">Murata</field>
+        <field name="Voltage">16V</field>
+        <field name="Dielectric">X7R</field>
+        <field name="Preferred_Supplier">DigiKey</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="GRM188R71C104KA01D"/>
+      <property name="Manufacturer" value="Murata"/>
+      <property name="Voltage" value="16V"/>
+      <property name="Dielectric" value="X7R"/>
+      <property name="Preferred_Supplier" value="DigiKey"/>
+      <property name="Sheetname" value="Buttons and LED ring interface"/>
+      <property name="Sheetfile" value="controls_led.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Buttons and LED ring interface/" tstamps="/bafaca00-c567-4d6d-b0f8-a037958e9ac3/"/>
+      <tstamps>65c81a83-18df-421c-ad0b-f951f0cd1557</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C51">
+      <value>100n / 16V</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="MPN">GRM188R71C104KA01D</field>
+        <field name="Manufacturer">Murata</field>
+        <field name="Voltage">16V</field>
+        <field name="Dielectric">X7R</field>
+        <field name="Preferred_Supplier">DigiKey</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="GRM188R71C104KA01D"/>
+      <property name="Manufacturer" value="Murata"/>
+      <property name="Voltage" value="16V"/>
+      <property name="Dielectric" value="X7R"/>
+      <property name="Preferred_Supplier" value="DigiKey"/>
+      <property name="Sheetname" value="Buttons and LED ring interface"/>
+      <property name="Sheetfile" value="controls_led.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Buttons and LED ring interface/" tstamps="/bafaca00-c567-4d6d-b0f8-a037958e9ac3/"/>
+      <tstamps>b73823fa-1df2-4009-a056-2557ef57765c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C52">
+      <value>100n / 16V</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="MPN">GRM188R71C104KA01D</field>
+        <field name="Manufacturer">Murata</field>
+        <field name="Voltage">16V</field>
+        <field name="Dielectric">X7R</field>
+        <field name="Preferred_Supplier">DigiKey</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="GRM188R71C104KA01D"/>
+      <property name="Manufacturer" value="Murata"/>
+      <property name="Voltage" value="16V"/>
+      <property name="Dielectric" value="X7R"/>
+      <property name="Preferred_Supplier" value="DigiKey"/>
+      <property name="Sheetname" value="Buttons and LED ring interface"/>
+      <property name="Sheetfile" value="controls_led.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Buttons and LED ring interface/" tstamps="/bafaca00-c567-4d6d-b0f8-a037958e9ac3/"/>
+      <tstamps>b7078896-c605-42a9-be12-5f7e5063fa6d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C53">
+      <value>100n / 16V</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="MPN">GRM188R71C104KA01D</field>
+        <field name="Manufacturer">Murata</field>
+        <field name="Voltage">16V</field>
+        <field name="Dielectric">X7R</field>
+        <field name="Preferred_Supplier">DigiKey</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="GRM188R71C104KA01D"/>
+      <property name="Manufacturer" value="Murata"/>
+      <property name="Voltage" value="16V"/>
+      <property name="Dielectric" value="X7R"/>
+      <property name="Preferred_Supplier" value="DigiKey"/>
+      <property name="Sheetname" value="Buttons and LED ring interface"/>
+      <property name="Sheetfile" value="controls_led.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Buttons and LED ring interface/" tstamps="/bafaca00-c567-4d6d-b0f8-a037958e9ac3/"/>
+      <tstamps>e2ca6f3e-2717-44ad-bddc-402b44b3898d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C54">
+      <value>100n / 16V</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="MPN">GRM188R71C104KA01D</field>
+        <field name="Manufacturer">Murata</field>
+        <field name="Voltage">16V</field>
+        <field name="Dielectric">X7R</field>
+        <field name="Preferred_Supplier">DigiKey</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="GRM188R71C104KA01D"/>
+      <property name="Manufacturer" value="Murata"/>
+      <property name="Voltage" value="16V"/>
+      <property name="Dielectric" value="X7R"/>
+      <property name="Preferred_Supplier" value="DigiKey"/>
+      <property name="Sheetname" value="Buttons and LED ring interface"/>
+      <property name="Sheetfile" value="controls_led.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Buttons and LED ring interface/" tstamps="/bafaca00-c567-4d6d-b0f8-a037958e9ac3/"/>
+      <tstamps>af47cd90-bfa5-4fb6-8a9e-cb8ed3c4b395</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C55">
+      <value>1000u / 10V</value>
+      <footprint>Capacitor_SMD:CP_Elec_10x10.5</footprint>
+      <description>Polarized capacitor</description>
+      <fields>
+        <field name="MPN">EEE-FK1A102P</field>
+        <field name="Manufacturer">Panasonic</field>
+        <field name="Voltage">10V</field>
+        <field name="Dielectric">Aluminum</field>
+        <field name="Preferred_Supplier">DigiKey</field>
+        <field name="Footprint">Capacitor_SMD:CP_Elec_10x10.5</field>
+        <field name="Datasheet"/>
+        <field name="Description">Polarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C_Polarized" description="Polarized capacitor"/>
+      <property name="MPN" value="EEE-FK1A102P"/>
+      <property name="Manufacturer" value="Panasonic"/>
+      <property name="Voltage" value="10V"/>
+      <property name="Dielectric" value="Aluminum"/>
+      <property name="Preferred_Supplier" value="DigiKey"/>
+      <property name="Sheetname" value="Buttons and LED ring interface"/>
+      <property name="Sheetfile" value="controls_led.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="CP_*"/>
+      <sheetpath names="/Buttons and LED ring interface/" tstamps="/bafaca00-c567-4d6d-b0f8-a037958e9ac3/"/>
+      <tstamps>59de2e38-a1a6-4870-aef7-84c8c1b510b5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J6">
+      <value>5V WS2812B RING / 16px</value>
+      <footprint>SoundMachine:JST_XH_S3B-XH-A_1x03_P2.50mm_Horizontal_Edge</footprint>
+      <description>Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <fields>
+        <field name="MPN">S3B-XH-A(LF)(SN)</field>
+        <field name="Manufacturer">JST</field>
+        <field name="Notes">Right-angle connector facing right, housing overhangs PCB. Pin 1 +5V, pin 2 DIN, pin 3 GND. Top-to-bottom: GND, DIN, +5V. Confirm ring wire order.</field>
+        <field name="Footprint">SoundMachine:JST_XH_S3B-XH-A_1x03_P2.50mm_Horizontal_Edge</field>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <libsource lib="Connector_Generic" part="Conn_01x03" description="Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="MPN" value="S3B-XH-A(LF)(SN)"/>
+      <property name="Manufacturer" value="JST"/>
+      <property name="Notes" value="Right-angle connector facing right, housing overhangs PCB. Pin 1 +5V, pin 2 DIN, pin 3 GND. Top-to-bottom: GND, DIN, +5V. Confirm ring wire order."/>
+      <property name="Sheetname" value="Buttons and LED ring interface"/>
+      <property name="Sheetfile" value="controls_led.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/Buttons and LED ring interface/" tstamps="/bafaca00-c567-4d6d-b0f8-a037958e9ac3/"/>
+      <tstamps>ee48b020-5f1d-4847-87ca-41df94741e49</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R50">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="MPN">RC0603FR-0710KL</field>
+        <field name="Manufacturer">Yageo</field>
+        <field name="Tolerance">1%</field>
+        <field name="Power">0.1W</field>
+        <field name="Preferred_Supplier">DigiKey / JLC equivalent</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="RC0603FR-0710KL"/>
+      <property name="Manufacturer" value="Yageo"/>
+      <property name="Tolerance" value="1%"/>
+      <property name="Power" value="0.1W"/>
+      <property name="Preferred_Supplier" value="DigiKey / JLC equivalent"/>
+      <property name="Sheetname" value="Buttons and LED ring interface"/>
+      <property name="Sheetfile" value="controls_led.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Buttons and LED ring interface/" tstamps="/bafaca00-c567-4d6d-b0f8-a037958e9ac3/"/>
+      <tstamps>434168f4-7953-4c44-b968-5187fb6479b4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R51">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="MPN">RC0603FR-0710KL</field>
+        <field name="Manufacturer">Yageo</field>
+        <field name="Tolerance">1%</field>
+        <field name="Power">0.1W</field>
+        <field name="Preferred_Supplier">DigiKey / JLC equivalent</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="RC0603FR-0710KL"/>
+      <property name="Manufacturer" value="Yageo"/>
+      <property name="Tolerance" value="1%"/>
+      <property name="Power" value="0.1W"/>
+      <property name="Preferred_Supplier" value="DigiKey / JLC equivalent"/>
+      <property name="Sheetname" value="Buttons and LED ring interface"/>
+      <property name="Sheetfile" value="controls_led.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Buttons and LED ring interface/" tstamps="/bafaca00-c567-4d6d-b0f8-a037958e9ac3/"/>
+      <tstamps>fbadaa47-368f-49f1-8150-4a1156bf9820</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R52">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="MPN">RC0603FR-0710KL</field>
+        <field name="Manufacturer">Yageo</field>
+        <field name="Tolerance">1%</field>
+        <field name="Power">0.1W</field>
+        <field name="Preferred_Supplier">DigiKey / JLC equivalent</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="RC0603FR-0710KL"/>
+      <property name="Manufacturer" value="Yageo"/>
+      <property name="Tolerance" value="1%"/>
+      <property name="Power" value="0.1W"/>
+      <property name="Preferred_Supplier" value="DigiKey / JLC equivalent"/>
+      <property name="Sheetname" value="Buttons and LED ring interface"/>
+      <property name="Sheetfile" value="controls_led.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Buttons and LED ring interface/" tstamps="/bafaca00-c567-4d6d-b0f8-a037958e9ac3/"/>
+      <tstamps>3f9f862d-601d-4701-8d2a-81d16c89f838</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R53">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="MPN">RC0603FR-0710KL</field>
+        <field name="Manufacturer">Yageo</field>
+        <field name="Tolerance">1%</field>
+        <field name="Power">0.1W</field>
+        <field name="Preferred_Supplier">DigiKey / JLC equivalent</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="RC0603FR-0710KL"/>
+      <property name="Manufacturer" value="Yageo"/>
+      <property name="Tolerance" value="1%"/>
+      <property name="Power" value="0.1W"/>
+      <property name="Preferred_Supplier" value="DigiKey / JLC equivalent"/>
+      <property name="Sheetname" value="Buttons and LED ring interface"/>
+      <property name="Sheetfile" value="controls_led.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Buttons and LED ring interface/" tstamps="/bafaca00-c567-4d6d-b0f8-a037958e9ac3/"/>
+      <tstamps>7178da1a-ddc6-48da-8382-ac9c89db8a9f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R54">
+      <value>100k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="MPN">RC0603FR-07100KL</field>
+        <field name="Manufacturer">Yageo</field>
+        <field name="Tolerance">1%</field>
+        <field name="Power">0.1W</field>
+        <field name="Preferred_Supplier">DigiKey / JLC equivalent</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="RC0603FR-07100KL"/>
+      <property name="Manufacturer" value="Yageo"/>
+      <property name="Tolerance" value="1%"/>
+      <property name="Power" value="0.1W"/>
+      <property name="Preferred_Supplier" value="DigiKey / JLC equivalent"/>
+      <property name="Sheetname" value="Buttons and LED ring interface"/>
+      <property name="Sheetfile" value="controls_led.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Buttons and LED ring interface/" tstamps="/bafaca00-c567-4d6d-b0f8-a037958e9ac3/"/>
+      <tstamps>2d501242-69c7-464f-9bca-3f68b86aedd5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R55">
+      <value>330</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="MPN">RC0603FR-07330RL</field>
+        <field name="Manufacturer">Yageo</field>
+        <field name="Tolerance">1%</field>
+        <field name="Power">0.1W</field>
+        <field name="Preferred_Supplier">DigiKey / JLC equivalent</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="RC0603FR-07330RL"/>
+      <property name="Manufacturer" value="Yageo"/>
+      <property name="Tolerance" value="1%"/>
+      <property name="Power" value="0.1W"/>
+      <property name="Preferred_Supplier" value="DigiKey / JLC equivalent"/>
+      <property name="Sheetname" value="Buttons and LED ring interface"/>
+      <property name="Sheetfile" value="controls_led.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Buttons and LED ring interface/" tstamps="/bafaca00-c567-4d6d-b0f8-a037958e9ac3/"/>
+      <tstamps>e967e75b-ddfb-4365-b86a-9d41e3cf8c2a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW2">
+      <value>MODE</value>
+      <footprint>Button_Switch_THT:SW_PUSH_6mm</footprint>
+      <description>Push button switch, generic, two pins</description>
+      <fields>
+        <field name="MPN">B3F-1000</field>
+        <field name="Manufacturer">Omron</field>
+        <field name="Footprint">Button_Switch_THT:SW_PUSH_6mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Push button switch, generic, two pins</field>
+      </fields>
+      <libsource lib="Switch" part="SW_Push" description="Push button switch, generic, two pins"/>
+      <property name="MPN" value="B3F-1000"/>
+      <property name="Manufacturer" value="Omron"/>
+      <property name="Sheetname" value="Buttons and LED ring interface"/>
+      <property name="Sheetfile" value="controls_led.kicad_sch"/>
+      <property name="ki_keywords" value="switch normally-open pushbutton push-button"/>
+      <sheetpath names="/Buttons and LED ring interface/" tstamps="/bafaca00-c567-4d6d-b0f8-a037958e9ac3/"/>
+      <tstamps>c9e057f4-5b8a-4a6b-8c26-bf68c069533b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW3">
+      <value>NEXT</value>
+      <footprint>Button_Switch_THT:SW_PUSH_6mm</footprint>
+      <description>Push button switch, generic, two pins</description>
+      <fields>
+        <field name="MPN">B3F-1000</field>
+        <field name="Manufacturer">Omron</field>
+        <field name="Footprint">Button_Switch_THT:SW_PUSH_6mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Push button switch, generic, two pins</field>
+      </fields>
+      <libsource lib="Switch" part="SW_Push" description="Push button switch, generic, two pins"/>
+      <property name="MPN" value="B3F-1000"/>
+      <property name="Manufacturer" value="Omron"/>
+      <property name="Sheetname" value="Buttons and LED ring interface"/>
+      <property name="Sheetfile" value="controls_led.kicad_sch"/>
+      <property name="ki_keywords" value="switch normally-open pushbutton push-button"/>
+      <sheetpath names="/Buttons and LED ring interface/" tstamps="/bafaca00-c567-4d6d-b0f8-a037958e9ac3/"/>
+      <tstamps>4bacb522-82a9-4fd8-8557-02f7338e2e8c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW4">
+      <value>VOLUME</value>
+      <footprint>Button_Switch_THT:SW_PUSH_6mm</footprint>
+      <description>Push button switch, generic, two pins</description>
+      <fields>
+        <field name="MPN">B3F-1000</field>
+        <field name="Manufacturer">Omron</field>
+        <field name="Footprint">Button_Switch_THT:SW_PUSH_6mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Push button switch, generic, two pins</field>
+      </fields>
+      <libsource lib="Switch" part="SW_Push" description="Push button switch, generic, two pins"/>
+      <property name="MPN" value="B3F-1000"/>
+      <property name="Manufacturer" value="Omron"/>
+      <property name="Sheetname" value="Buttons and LED ring interface"/>
+      <property name="Sheetfile" value="controls_led.kicad_sch"/>
+      <property name="ki_keywords" value="switch normally-open pushbutton push-button"/>
+      <sheetpath names="/Buttons and LED ring interface/" tstamps="/bafaca00-c567-4d6d-b0f8-a037958e9ac3/"/>
+      <tstamps>13c17bba-90cd-464c-bba8-237669b2593f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW5">
+      <value>LIGHT</value>
+      <footprint>Button_Switch_THT:SW_PUSH_6mm</footprint>
+      <description>Push button switch, generic, two pins</description>
+      <fields>
+        <field name="MPN">B3F-1000</field>
+        <field name="Manufacturer">Omron</field>
+        <field name="Footprint">Button_Switch_THT:SW_PUSH_6mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Push button switch, generic, two pins</field>
+      </fields>
+      <libsource lib="Switch" part="SW_Push" description="Push button switch, generic, two pins"/>
+      <property name="MPN" value="B3F-1000"/>
+      <property name="Manufacturer" value="Omron"/>
+      <property name="Sheetname" value="Buttons and LED ring interface"/>
+      <property name="Sheetfile" value="controls_led.kicad_sch"/>
+      <property name="ki_keywords" value="switch normally-open pushbutton push-button"/>
+      <sheetpath names="/Buttons and LED ring interface/" tstamps="/bafaca00-c567-4d6d-b0f8-a037958e9ac3/"/>
+      <tstamps>e2838111-2906-4b18-8a4f-4f25a27adb8c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U4">
+      <value>SN74AHCT1G125DBVR</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-5</footprint>
+      <datasheet>http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf</datasheet>
+      <description>Single Buffer Gate Tri-State, Low-Voltage CMOS</description>
+      <fields>
+        <field name="MPN">SN74AHCT1G125DBVR</field>
+        <field name="Manufacturer">Texas Instruments</field>
+        <field name="LCSC">C7484</field>
+        <field name="DigiKey_PN">296-4708-1-ND</field>
+        <field name="Notes">AHCT input accepts 3.3V at 5V supply. Do not replace with AHC/HC.</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-5</field>
+        <field name="Datasheet">http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf</field>
+        <field name="Description">Single Buffer Gate Tri-State, Low-Voltage CMOS</field>
+      </fields>
+      <libsource lib="74xGxx" part="74AHCT1G125" description="Single Buffer Gate Tri-State, Low-Voltage CMOS"/>
+      <property name="MPN" value="SN74AHCT1G125DBVR"/>
+      <property name="Manufacturer" value="Texas Instruments"/>
+      <property name="LCSC" value="C7484"/>
+      <property name="DigiKey_PN" value="296-4708-1-ND"/>
+      <property name="Notes" value="AHCT input accepts 3.3V at 5V supply. Do not replace with AHC/HC."/>
+      <property name="Sheetname" value="Buttons and LED ring interface"/>
+      <property name="Sheetfile" value="controls_led.kicad_sch"/>
+      <property name="ki_keywords" value="Single Gate Buff Tri-State LVC CMOS"/>
+      <property name="ki_fp_filters" value="SOT* SG-*"/>
+      <sheetpath names="/Buttons and LED ring interface/" tstamps="/bafaca00-c567-4d6d-b0f8-a037958e9ac3/"/>
+      <tstamps>9fbd508d-17dc-49fe-b95f-974bb224c1e0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="5"/>
+            <pin num="3"/>
+            <pin num="1"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="74xGxx" part="74AHCT1G125">
+      <description>Single Buffer Gate Tri-State, Low-Voltage CMOS</description>
+      <docs>http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf</docs>
+      <footprints>
+        <fp>SOT*</fp>
+        <fp>SG-*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">74AHCT1G125</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf</field>
+        <field name="Description">Single Buffer Gate Tri-State, Low-Voltage CMOS</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="input"/>
+        <pin num="2" name="" type="input"/>
+        <pin num="3" name="GND" type="power_in"/>
+        <pin num="4" name="" type="tri_state"/>
+        <pin num="5" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Audio" part="MAX98357A">
+      <description>Mono DAC with amplifier, I2S, PCM, TDM, 32-bit, 96khz, 3.2W, TQFP-16</description>
+      <docs>https://www.analog.com/media/en/technical-documentation/data-sheets/MAX98357A-MAX98357B.pdf</docs>
+      <footprints>
+        <fp>TQFN*3x3mm*P0.5mm*EP1.23x1.23mm*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">MAX98357A</field>
+        <field name="Footprint">Package_DFN_QFN:TQFN-16-1EP_3x3mm_P0.5mm_EP1.23x1.23mm</field>
+        <field name="Datasheet">https://www.analog.com/media/en/technical-documentation/data-sheets/MAX98357A-MAX98357B.pdf</field>
+        <field name="Description">Mono DAC with amplifier, I2S, PCM, TDM, 32-bit, 96khz, 3.2W, TQFP-16</field>
+      </fields>
+      <pins>
+        <pin num="1" name="DIN" type="input"/>
+        <pin num="2" name="GAIN_SLOT" type="passive"/>
+        <pin num="3" name="GND" type="power_in"/>
+        <pin num="4" name="~{SD_MODE}" type="input"/>
+        <pin num="5" name="NC" type="no_connect"/>
+        <pin num="6" name="NC" type="no_connect"/>
+        <pin num="7" name="VDD" type="power_in"/>
+        <pin num="8" name="VDD" type="passive"/>
+        <pin num="9" name="OUTP" type="output"/>
+        <pin num="10" name="OUTN" type="output"/>
+        <pin num="11" name="GND" type="passive"/>
+        <pin num="12" name="NC" type="no_connect"/>
+        <pin num="13" name="NC" type="no_connect"/>
+        <pin num="14" name="LRCLK" type="input"/>
+        <pin num="15" name="GND" type="passive"/>
+        <pin num="16" name="BCLK" type="input"/>
+        <pin num="17" name="PAD" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector" part="Micro_SD_Card_Det_Hirose_DM3AT">
+      <description>Micro SD Card Socket with card detection pins</description>
+      <docs>https://www.hirose.com/product/en/download_file/key_name/DM3/category/Catalog/doc_file_id/49662/?file_category_id=4&amp;item_id=195&amp;is_series=1</docs>
+      <footprints>
+        <fp>microSD*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Micro_SD_Card_Det_Hirose_DM3AT</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">https://www.hirose.com/product/en/download_file/key_name/DM3/category/Catalog/doc_file_id/49662/?file_category_id=4&amp;item_id=195&amp;is_series=1</field>
+        <field name="Description">Micro SD Card Socket with card detection pins</field>
+      </fields>
+      <pins>
+        <pin num="1" name="DAT2" type="bidirectional"/>
+        <pin num="2" name="DAT3/CD" type="bidirectional"/>
+        <pin num="3" name="CMD" type="input"/>
+        <pin num="4" name="VDD" type="power_in"/>
+        <pin num="5" name="CLK" type="input"/>
+        <pin num="6" name="VSS" type="power_in"/>
+        <pin num="7" name="DAT0" type="bidirectional"/>
+        <pin num="8" name="DAT1" type="bidirectional"/>
+        <pin num="9" name="DET_B" type="passive"/>
+        <pin num="10" name="DET_A" type="passive"/>
+        <pin num="SH" name="SHIELD" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector" part="USB_C_Receptacle_USB2.0_16P">
+      <description>USB 2.0-only 16P Type-C Receptacle connector</description>
+      <docs>https://www.usb.org/sites/default/files/documents/usb_type-c.zip</docs>
+      <footprints>
+        <fp>USB*C*Receptacle*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">USB_C_Receptacle_USB2.0_16P</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">https://www.usb.org/sites/default/files/documents/usb_type-c.zip</field>
+        <field name="Description">USB 2.0-only 16P Type-C Receptacle connector</field>
+      </fields>
+      <pins>
+        <pin num="A1" name="GND" type="passive"/>
+        <pin num="A4" name="VBUS" type="passive"/>
+        <pin num="A5" name="CC1" type="bidirectional"/>
+        <pin num="A6" name="D+" type="bidirectional"/>
+        <pin num="A7" name="D-" type="bidirectional"/>
+        <pin num="A8" name="SBU1" type="bidirectional"/>
+        <pin num="A9" name="VBUS" type="passive"/>
+        <pin num="A12" name="GND" type="passive"/>
+        <pin num="B1" name="GND" type="passive"/>
+        <pin num="B4" name="VBUS" type="passive"/>
+        <pin num="B5" name="CC2" type="bidirectional"/>
+        <pin num="B6" name="D+" type="bidirectional"/>
+        <pin num="B7" name="D-" type="bidirectional"/>
+        <pin num="B8" name="SBU2" type="bidirectional"/>
+        <pin num="B9" name="VBUS" type="passive"/>
+        <pin num="B12" name="GND" type="passive"/>
+        <pin num="SH" name="SHIELD" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector_Generic" part="Conn_01x02">
+      <description>Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <footprints>
+        <fp>Connector*:*_1x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_01x02</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector_Generic" part="Conn_01x03">
+      <description>Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <footprints>
+        <fp>Connector*:*_1x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_01x03</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+        <pin num="3" name="Pin_3" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector_Generic" part="Conn_01x04">
+      <description>Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <footprints>
+        <fp>Connector*:*_1x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_01x04</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+        <pin num="3" name="Pin_3" type="passive"/>
+        <pin num="4" name="Pin_4" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="C">
+      <description>Unpolarized capacitor</description>
+      <footprints>
+        <fp>C_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="C_Polarized">
+      <description>Polarized capacitor</description>
+      <footprints>
+        <fp>CP_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C_Polarized</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Polarized capacitor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="D_TVS">
+      <description>Bidirectional transient-voltage-suppression diode</description>
+      <footprints>
+        <fp>TO-???*</fp>
+        <fp>*_Diode_*</fp>
+        <fp>*SingleDiode*</fp>
+        <fp>D_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">D_TVS</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Bidirectional transient-voltage-suppression diode</field>
+      </fields>
+      <pins>
+        <pin num="1" name="A1" type="passive"/>
+        <pin num="2" name="A2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="Fuse">
+      <description>Fuse</description>
+      <footprints>
+        <fp>*Fuse*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">F</field>
+        <field name="Value">Fuse</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Fuse</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="L">
+      <description>Inductor</description>
+      <footprints>
+        <fp>Choke_*</fp>
+        <fp>*Coil*</fp>
+        <fp>Inductor_*</fp>
+        <fp>L_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">L</field>
+        <field name="Value">L</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Inductor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="R">
+      <description>Resistor</description>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Power_Protection" part="USBLC6-2SC6">
+      <description>Very low capacitance ESD protection diode, 2 data-line, SOT-23-6</description>
+      <docs>https://www.st.com/resource/en/datasheet/usblc6-2.pdf</docs>
+      <footprints>
+        <fp>SOT?23*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">USBLC6-2SC6</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-6</field>
+        <field name="Datasheet">https://www.st.com/resource/en/datasheet/usblc6-2.pdf</field>
+        <field name="Description">Very low capacitance ESD protection diode, 2 data-line, SOT-23-6</field>
+      </fields>
+      <pins>
+        <pin num="1" name="I/O1" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="I/O2" type="passive"/>
+        <pin num="4" name="I/O2" type="passive"/>
+        <pin num="5" name="VBUS" type="passive"/>
+        <pin num="6" name="I/O1" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="RF_Module" part="ESP32-S3-WROOM-1">
+      <description>RF Module, ESP32-S3 SoC, Wi-Fi 802.11b/g/n, Bluetooth, BLE, 32-bit, 3.3V, onboard antenna, SMD</description>
+      <docs>https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf</docs>
+      <footprints>
+        <fp>ESP32?S3?WROOM?1*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">ESP32-S3-WROOM-1</field>
+        <field name="Footprint">RF_Module:ESP32-S3-WROOM-1</field>
+        <field name="Datasheet">https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf</field>
+        <field name="Description">RF Module, ESP32-S3 SoC, Wi-Fi 802.11b/g/n, Bluetooth, BLE, 32-bit, 3.3V, onboard antenna, SMD</field>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="power_in"/>
+        <pin num="2" name="3V3" type="power_in"/>
+        <pin num="3" name="EN" type="input"/>
+        <pin num="4" name="IO4" type="bidirectional"/>
+        <pin num="5" name="IO5" type="bidirectional"/>
+        <pin num="6" name="IO6" type="bidirectional"/>
+        <pin num="7" name="IO7" type="bidirectional"/>
+        <pin num="8" name="IO15" type="bidirectional"/>
+        <pin num="9" name="IO16" type="bidirectional"/>
+        <pin num="10" name="IO17" type="bidirectional"/>
+        <pin num="11" name="IO18" type="bidirectional"/>
+        <pin num="12" name="IO8" type="bidirectional"/>
+        <pin num="13" name="USB_D-" type="bidirectional"/>
+        <pin num="14" name="USB_D+" type="bidirectional"/>
+        <pin num="15" name="IO3" type="bidirectional"/>
+        <pin num="16" name="IO46" type="bidirectional"/>
+        <pin num="17" name="IO9" type="bidirectional"/>
+        <pin num="18" name="IO10" type="bidirectional"/>
+        <pin num="19" name="IO11" type="bidirectional"/>
+        <pin num="20" name="IO12" type="bidirectional"/>
+        <pin num="21" name="IO13" type="bidirectional"/>
+        <pin num="22" name="IO14" type="bidirectional"/>
+        <pin num="23" name="IO21" type="bidirectional"/>
+        <pin num="24" name="IO47" type="bidirectional"/>
+        <pin num="25" name="IO48" type="bidirectional"/>
+        <pin num="26" name="IO45" type="bidirectional"/>
+        <pin num="27" name="IO0" type="bidirectional"/>
+        <pin num="28" name="IO35" type="bidirectional"/>
+        <pin num="29" name="IO36" type="bidirectional"/>
+        <pin num="30" name="IO37" type="bidirectional"/>
+        <pin num="31" name="IO38" type="bidirectional"/>
+        <pin num="32" name="IO39" type="bidirectional"/>
+        <pin num="33" name="IO40" type="bidirectional"/>
+        <pin num="34" name="IO41" type="bidirectional"/>
+        <pin num="35" name="IO42" type="bidirectional"/>
+        <pin num="36" name="RXD0" type="bidirectional"/>
+        <pin num="37" name="TXD0" type="bidirectional"/>
+        <pin num="38" name="IO2" type="bidirectional"/>
+        <pin num="39" name="IO1" type="bidirectional"/>
+        <pin num="40" name="GND" type="passive"/>
+        <pin num="41" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Regulator_Switching" part="AP63203WU">
+      <description>2A, 1.1MHz Buck DC/DC Converter, fixed 3.3V output voltage, TSOT-23-6</description>
+      <docs>https://www.diodes.com/assets/Datasheets/AP63200-AP63201-AP63203-AP63205.pdf</docs>
+      <footprints>
+        <fp>TSOT?23*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">AP63203WU</field>
+        <field name="Footprint">Package_TO_SOT_SMD:TSOT-23-6</field>
+        <field name="Datasheet">https://www.diodes.com/assets/Datasheets/AP63200-AP63201-AP63203-AP63205.pdf</field>
+        <field name="Description">2A, 1.1MHz Buck DC/DC Converter, fixed 3.3V output voltage, TSOT-23-6</field>
+      </fields>
+      <pins>
+        <pin num="1" name="FB" type="input"/>
+        <pin num="2" name="EN" type="input"/>
+        <pin num="3" name="IN" type="power_in"/>
+        <pin num="4" name="GND" type="power_in"/>
+        <pin num="5" name="SW" type="output"/>
+        <pin num="6" name="BST" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SoundMachine" part="Offboard_Power_Button">
+      <description>External latching power pushbutton; one pole of PB400EEQR1BLK DPST. Off-board wiring only.</description>
+      <docs>https://www.e-switch.com/wp-content/uploads/2022/05/PB400.pdf</docs>
+      <fields>
+        <field name="Reference">SW</field>
+        <field name="Value">Offboard_Power_Button</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">https://www.e-switch.com/wp-content/uploads/2022/05/PB400.pdf</field>
+        <field name="Description">External latching power pushbutton; one pole of PB400EEQR1BLK DPST. Off-board wiring only.</field>
+      </fields>
+      <pins>
+        <pin num="1" name="IN" type="passive"/>
+        <pin num="2" name="OUT" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Switch" part="SW_Push">
+      <description>Push button switch, generic, two pins</description>
+      <fields>
+        <field name="Reference">SW</field>
+        <field name="Value">SW_Push</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Push button switch, generic, two pins</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Transistor_FET" part="Q_PMOS_GDS">
+      <description>P-MOSFET transistor, gate/drain/source</description>
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">Q_PMOS_GDS</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">P-MOSFET transistor, gate/drain/source</field>
+      </fields>
+      <pins>
+        <pin num="1" name="G" type="input"/>
+        <pin num="2" name="D" type="passive"/>
+        <pin num="3" name="S" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="74xGxx">
+      <uri>${KICAD10_SYMBOL_DIR}/74xGxx.kicad_sym</uri>
+    </library>
+    <library logical="Audio">
+      <uri>${KICAD10_SYMBOL_DIR}/Audio.kicad_sym</uri>
+    </library>
+    <library logical="Connector">
+      <uri>${KICAD10_SYMBOL_DIR}/Connector.kicad_sym</uri>
+    </library>
+    <library logical="Connector_Generic">
+      <uri>${KICAD10_SYMBOL_DIR}/Connector_Generic.kicad_sym</uri>
+    </library>
+    <library logical="Device">
+      <uri>${KICAD10_SYMBOL_DIR}/Device.kicad_sym</uri>
+    </library>
+    <library logical="Power_Protection">
+      <uri>${KICAD10_SYMBOL_DIR}/Power_Protection.kicad_sym</uri>
+    </library>
+    <library logical="RF_Module">
+      <uri>${KICAD10_SYMBOL_DIR}/RF_Module.kicad_sym</uri>
+    </library>
+    <library logical="Regulator_Switching">
+      <uri>${KICAD10_SYMBOL_DIR}/Regulator_Switching.kicad_sym</uri>
+    </library>
+    <library logical="SoundMachine">
+      <uri>${KIPRJMOD}/SoundMachine.kicad_sym</uri>
+    </library>
+    <library logical="Switch">
+      <uri>${KICAD10_SYMBOL_DIR}/Switch.kicad_sym</uri>
+    </library>
+    <library logical="Transistor_FET">
+      <uri>${KICAD10_SYMBOL_DIR}/Transistor_FET.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="3V3" class="Power3V3,Default">
+      <node ref="C10" pin="1" pintype="passive"/>
+      <node ref="C11" pin="1" pintype="passive"/>
+      <node ref="C33" pin="1" pintype="passive"/>
+      <node ref="C34" pin="1" pintype="passive"/>
+      <node ref="C4" pin="1" pintype="passive"/>
+      <node ref="C5" pin="1" pintype="passive"/>
+      <node ref="J4" pin="4" pinfunction="Pin_4_4" pintype="passive"/>
+      <node ref="J7" pin="4" pinfunction="VDD_4" pintype="power_in"/>
+      <node ref="L1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R10" pin="1" pintype="passive"/>
+      <node ref="R11" pin="1" pintype="passive"/>
+      <node ref="R34" pin="1" pintype="passive"/>
+      <node ref="R35" pin="1" pintype="passive"/>
+      <node ref="R36" pin="1" pintype="passive"/>
+      <node ref="R37" pin="1" pintype="passive"/>
+      <node ref="R38" pin="1" pintype="passive"/>
+      <node ref="R39" pin="1" pintype="passive"/>
+      <node ref="R50" pin="1" pintype="passive"/>
+      <node ref="R51" pin="1" pintype="passive"/>
+      <node ref="R52" pin="1" pintype="passive"/>
+      <node ref="R53" pin="1" pintype="passive"/>
+      <node ref="U1" pin="2" pinfunction="3V3_2" pintype="power_in"/>
+      <node ref="U2" pin="1" pinfunction="FB_1" pintype="input"/>
+    </net>
+    <net code="2" name="5V_FUSED" class="Power5V,Default">
+      <node ref="F1" pin="2" pintype="passive"/>
+      <node ref="Q1" pin="2" pinfunction="D_2" pintype="passive"/>
+    </net>
+    <net code="3" name="5V_IN" class="Power5V,Default">
+      <node ref="F1" pin="1" pintype="passive"/>
+      <node ref="J1" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+    </net>
+    <net code="4" name="5V_MAIN" class="Power5V,Default">
+      <node ref="C1" pin="1" pintype="passive"/>
+      <node ref="C2" pin="1" pintype="passive"/>
+      <node ref="C3" pin="1" pintype="passive"/>
+      <node ref="C30" pin="1" pintype="passive"/>
+      <node ref="C31" pin="1" pintype="passive"/>
+      <node ref="C32" pin="1" pintype="passive"/>
+      <node ref="C54" pin="1" pintype="passive"/>
+      <node ref="C55" pin="1" pintype="passive"/>
+      <node ref="J2" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="J6" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="SW1" pin="2" pinfunction="OUT_2" pintype="passive"/>
+      <node ref="U2" pin="2" pinfunction="EN_2" pintype="input"/>
+      <node ref="U2" pin="3" pinfunction="IN_3" pintype="power_in"/>
+      <node ref="U3" pin="7" pinfunction="VDD_7" pintype="power_in"/>
+      <node ref="U3" pin="8" pinfunction="VDD_8" pintype="passive"/>
+      <node ref="U4" pin="5" pinfunction="VCC_5" pintype="power_in"/>
+    </net>
+    <net code="5" name="5V_REV" class="Power5V,Default">
+      <node ref="D1" pin="1" pinfunction="A1_1" pintype="passive"/>
+      <node ref="J2" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="Q1" pin="3" pinfunction="S_3" pintype="passive"/>
+      <node ref="SW1" pin="1" pinfunction="IN_1" pintype="passive"/>
+    </net>
+    <net code="6" name="AMP_BCLK" class="Default">
+      <node ref="R32" pin="2" pintype="passive"/>
+      <node ref="U3" pin="16" pinfunction="BCLK_16" pintype="input"/>
+    </net>
+    <net code="7" name="AMP_DIN" class="Default">
+      <node ref="R31" pin="2" pintype="passive"/>
+      <node ref="U3" pin="1" pinfunction="DIN_1" pintype="input"/>
+    </net>
+    <net code="8" name="AMP_ENABLE" class="Default">
+      <node ref="R30" pin="1" pintype="passive"/>
+      <node ref="U1" pin="19" pinfunction="IO11_19" pintype="bidirectional"/>
+      <node ref="U3" pin="4" pinfunction="~{SD_MODE}_4" pintype="input"/>
+    </net>
+    <net code="9" name="AMP_LRCLK" class="Default">
+      <node ref="R33" pin="2" pintype="passive"/>
+      <node ref="U3" pin="14" pinfunction="LRCLK_14" pintype="input"/>
+    </net>
+    <net code="10" name="BTN_LIGHT" class="Default">
+      <node ref="C53" pin="1" pintype="passive"/>
+      <node ref="R53" pin="2" pintype="passive"/>
+      <node ref="SW5" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="9" pinfunction="IO16_9" pintype="bidirectional"/>
+    </net>
+    <net code="11" name="BTN_MODE" class="Default">
+      <node ref="C50" pin="1" pintype="passive"/>
+      <node ref="R50" pin="2" pintype="passive"/>
+      <node ref="SW2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="21" pinfunction="IO13_21" pintype="bidirectional"/>
+    </net>
+    <net code="12" name="BTN_NEXT" class="Default">
+      <node ref="C51" pin="1" pintype="passive"/>
+      <node ref="R51" pin="2" pintype="passive"/>
+      <node ref="SW3" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="22" pinfunction="IO14_22" pintype="bidirectional"/>
+    </net>
+    <net code="13" name="BTN_VOLUME" class="Default">
+      <node ref="C52" pin="1" pintype="passive"/>
+      <node ref="R52" pin="2" pintype="passive"/>
+      <node ref="SW4" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="8" pinfunction="IO15_8" pintype="bidirectional"/>
+    </net>
+    <net code="14" name="BUCK_BST" class="Default">
+      <node ref="C6" pin="1" pintype="passive"/>
+      <node ref="U2" pin="6" pinfunction="BST_6" pintype="passive"/>
+    </net>
+    <net code="15" name="BUCK_SW" class="Default">
+      <node ref="C6" pin="2" pintype="passive"/>
+      <node ref="L1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U2" pin="5" pinfunction="SW_5" pintype="output"/>
+    </net>
+    <net code="16" name="ESP_BOOT" class="Default">
+      <node ref="R11" pin="2" pintype="passive"/>
+      <node ref="SW7" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="27" pinfunction="IO0_27" pintype="bidirectional"/>
+    </net>
+    <net code="17" name="ESP_EN" class="Default">
+      <node ref="C12" pin="1" pintype="passive"/>
+      <node ref="R10" pin="2" pintype="passive"/>
+      <node ref="SW6" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="3" pinfunction="EN_3" pintype="input"/>
+    </net>
+    <net code="18" name="GND" class="Default">
+      <node ref="C1" pin="2" pintype="passive"/>
+      <node ref="C10" pin="2" pintype="passive"/>
+      <node ref="C11" pin="2" pintype="passive"/>
+      <node ref="C12" pin="2" pintype="passive"/>
+      <node ref="C13" pin="2" pintype="passive"/>
+      <node ref="C14" pin="2" pintype="passive"/>
+      <node ref="C2" pin="2" pintype="passive"/>
+      <node ref="C3" pin="2" pintype="passive"/>
+      <node ref="C30" pin="2" pintype="passive"/>
+      <node ref="C31" pin="2" pintype="passive"/>
+      <node ref="C32" pin="2" pintype="passive"/>
+      <node ref="C33" pin="2" pintype="passive"/>
+      <node ref="C34" pin="2" pintype="passive"/>
+      <node ref="C4" pin="2" pintype="passive"/>
+      <node ref="C5" pin="2" pintype="passive"/>
+      <node ref="C50" pin="2" pintype="passive"/>
+      <node ref="C51" pin="2" pintype="passive"/>
+      <node ref="C52" pin="2" pintype="passive"/>
+      <node ref="C53" pin="2" pintype="passive"/>
+      <node ref="C54" pin="2" pintype="passive"/>
+      <node ref="C55" pin="2" pintype="passive"/>
+      <node ref="D1" pin="2" pinfunction="A2_2" pintype="passive"/>
+      <node ref="J1" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="J3" pin="A1" pinfunction="GND_A1" pintype="passive"/>
+      <node ref="J3" pin="A12" pinfunction="GND_A12" pintype="passive"/>
+      <node ref="J3" pin="B1" pinfunction="GND_B1" pintype="passive"/>
+      <node ref="J3" pin="B12" pinfunction="GND_B12" pintype="passive"/>
+      <node ref="J3" pin="SH" pinfunction="SHIELD_SH" pintype="passive"/>
+      <node ref="J4" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="J6" pin="3" pinfunction="Pin_3_3" pintype="passive"/>
+      <node ref="J7" pin="6" pinfunction="VSS_6" pintype="power_in"/>
+      <node ref="J7" pin="9" pinfunction="DET_B_9" pintype="passive"/>
+      <node ref="J7" pin="SH" pinfunction="SHIELD_SH" pintype="passive"/>
+      <node ref="R1" pin="2" pintype="passive"/>
+      <node ref="R12" pin="2" pintype="passive"/>
+      <node ref="R13" pin="2" pintype="passive"/>
+      <node ref="R17" pin="2" pintype="passive"/>
+      <node ref="R30" pin="2" pintype="passive"/>
+      <node ref="R54" pin="2" pintype="passive"/>
+      <node ref="SW2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="SW3" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="SW4" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="SW5" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="SW6" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="SW7" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="GND_1" pintype="power_in"/>
+      <node ref="U1" pin="40" pinfunction="GND_40" pintype="passive"/>
+      <node ref="U1" pin="41" pinfunction="GND_41" pintype="passive"/>
+      <node ref="U2" pin="4" pinfunction="GND_4" pintype="power_in"/>
+      <node ref="U3" pin="11" pinfunction="GND_11" pintype="passive"/>
+      <node ref="U3" pin="15" pinfunction="GND_15" pintype="passive"/>
+      <node ref="U3" pin="17" pinfunction="PAD_17" pintype="power_in"/>
+      <node ref="U3" pin="2" pinfunction="GAIN_SLOT_2" pintype="passive"/>
+      <node ref="U3" pin="3" pinfunction="GND_3" pintype="power_in"/>
+      <node ref="U4" pin="1" pintype="input"/>
+      <node ref="U4" pin="3" pinfunction="GND_3" pintype="power_in"/>
+      <node ref="U5" pin="2" pinfunction="GND_2" pintype="passive"/>
+    </net>
+    <net code="19" name="I2S_BCLK" class="Default">
+      <node ref="R32" pin="1" pintype="passive"/>
+      <node ref="U1" pin="12" pinfunction="IO8_12" pintype="bidirectional"/>
+    </net>
+    <net code="20" name="I2S_DOUT" class="Default">
+      <node ref="R31" pin="1" pintype="passive"/>
+      <node ref="U1" pin="18" pinfunction="IO10_18" pintype="bidirectional"/>
+    </net>
+    <net code="21" name="I2S_LRCLK" class="Default">
+      <node ref="R33" pin="1" pintype="passive"/>
+      <node ref="U1" pin="17" pinfunction="IO9_17" pintype="bidirectional"/>
+    </net>
+    <net code="22" name="LED_BUF" class="Default">
+      <node ref="R55" pin="1" pintype="passive"/>
+      <node ref="U4" pin="4" pintype="tri_state"/>
+    </net>
+    <net code="23" name="LED_DATA_3V3" class="Default">
+      <node ref="R54" pin="1" pintype="passive"/>
+      <node ref="U1" pin="20" pinfunction="IO12_20" pintype="bidirectional"/>
+      <node ref="U4" pin="2" pintype="input"/>
+    </net>
+    <net code="24" name="LED_DIN" class="Default">
+      <node ref="J6" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="R55" pin="2" pintype="passive"/>
+    </net>
+    <net code="25" name="REV_GATE" class="Default">
+      <node ref="Q1" pin="1" pinfunction="G_1" pintype="input"/>
+      <node ref="R1" pin="1" pintype="passive"/>
+    </net>
+    <net code="26" name="SD_CS" class="Default">
+      <node ref="J7" pin="2" pinfunction="DAT3/CD_2" pintype="bidirectional"/>
+      <node ref="R34" pin="2" pintype="passive"/>
+      <node ref="U1" pin="4" pinfunction="IO4_4" pintype="bidirectional"/>
+    </net>
+    <net code="27" name="SD_DAT1" class="Default">
+      <node ref="J7" pin="8" pinfunction="DAT1_8" pintype="bidirectional"/>
+      <node ref="R37" pin="2" pintype="passive"/>
+    </net>
+    <net code="28" name="SD_DAT2" class="Default">
+      <node ref="J7" pin="1" pinfunction="DAT2_1" pintype="bidirectional"/>
+      <node ref="R38" pin="2" pintype="passive"/>
+    </net>
+    <net code="29" name="SD_DETECT" class="Default">
+      <node ref="J7" pin="10" pinfunction="DET_A_10" pintype="passive"/>
+      <node ref="R39" pin="2" pintype="passive"/>
+      <node ref="U1" pin="10" pinfunction="IO17_10" pintype="bidirectional"/>
+    </net>
+    <net code="30" name="SD_MISO" class="Default">
+      <node ref="J7" pin="7" pinfunction="DAT0_7" pintype="bidirectional"/>
+      <node ref="R36" pin="2" pintype="passive"/>
+      <node ref="U1" pin="7" pinfunction="IO7_7" pintype="bidirectional"/>
+    </net>
+    <net code="31" name="SD_MOSI" class="Default">
+      <node ref="J7" pin="3" pinfunction="CMD_3" pintype="input"/>
+      <node ref="R35" pin="2" pintype="passive"/>
+      <node ref="U1" pin="5" pinfunction="IO5_5" pintype="bidirectional"/>
+    </net>
+    <net code="32" name="SD_SCK" class="Default">
+      <node ref="J7" pin="5" pinfunction="CLK_5" pintype="input"/>
+      <node ref="R40" pin="2" pintype="passive"/>
+    </net>
+    <net code="33" name="SD_SCK_IO" class="Default">
+      <node ref="R40" pin="1" pintype="passive"/>
+      <node ref="U1" pin="6" pinfunction="IO6_6" pintype="bidirectional"/>
+    </net>
+    <net code="34" name="SPK_N" class="Speaker,Default">
+      <node ref="J5" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="U3" pin="10" pinfunction="OUTN_10" pintype="output"/>
+    </net>
+    <net code="35" name="SPK_P" class="Speaker,Default">
+      <node ref="J5" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="U3" pin="9" pinfunction="OUTP_9" pintype="output"/>
+    </net>
+    <net code="36" name="UART_RX" class="Default">
+      <node ref="J4" pin="3" pinfunction="Pin_3_3" pintype="passive"/>
+      <node ref="U1" pin="36" pinfunction="RXD0_36" pintype="bidirectional"/>
+    </net>
+    <net code="37" name="UART_TX" class="Default">
+      <node ref="J4" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="U1" pin="37" pinfunction="TXD0_37" pintype="bidirectional"/>
+    </net>
+    <net code="38" name="USB_CC1" class="Default">
+      <node ref="J3" pin="A5" pinfunction="CC1_A5" pintype="bidirectional"/>
+      <node ref="R12" pin="1" pintype="passive"/>
+    </net>
+    <net code="39" name="USB_CC2" class="Default">
+      <node ref="J3" pin="B5" pinfunction="CC2_B5" pintype="bidirectional"/>
+      <node ref="R13" pin="1" pintype="passive"/>
+    </net>
+    <net code="40" name="USB_DM" class="USB,Default">
+      <node ref="J3" pin="A7" pinfunction="D-_A7" pintype="bidirectional"/>
+      <node ref="J3" pin="B7" pinfunction="D-_B7" pintype="bidirectional"/>
+      <node ref="R15" pin="1" pintype="passive"/>
+      <node ref="U5" pin="3" pinfunction="I/O2_3" pintype="passive"/>
+      <node ref="U5" pin="4" pinfunction="I/O2_4" pintype="passive"/>
+    </net>
+    <net code="41" name="USB_DM_MCU" class="USB,Default">
+      <node ref="R15" pin="2" pintype="passive"/>
+      <node ref="U1" pin="13" pinfunction="USB_D-_13" pintype="bidirectional"/>
+    </net>
+    <net code="42" name="USB_DP" class="USB,Default">
+      <node ref="J3" pin="A6" pinfunction="D+_A6" pintype="bidirectional"/>
+      <node ref="J3" pin="B6" pinfunction="D+_B6" pintype="bidirectional"/>
+      <node ref="R14" pin="1" pintype="passive"/>
+      <node ref="U5" pin="1" pinfunction="I/O1_1" pintype="passive"/>
+      <node ref="U5" pin="6" pinfunction="I/O1_6" pintype="passive"/>
+    </net>
+    <net code="43" name="USB_DP_MCU" class="USB,Default">
+      <node ref="R14" pin="2" pintype="passive"/>
+      <node ref="U1" pin="14" pinfunction="USB_D+_14" pintype="bidirectional"/>
+    </net>
+    <net code="44" name="USB_PRESENT" class="Default">
+      <node ref="C14" pin="1" pintype="passive"/>
+      <node ref="R16" pin="2" pintype="passive"/>
+      <node ref="R17" pin="1" pintype="passive"/>
+      <node ref="U1" pin="11" pinfunction="IO18_11" pintype="bidirectional"/>
+    </net>
+    <net code="45" name="USB_VBUS" class="Default">
+      <node ref="C13" pin="1" pintype="passive"/>
+      <node ref="J3" pin="A4" pinfunction="VBUS_A4" pintype="passive"/>
+      <node ref="J3" pin="A9" pinfunction="VBUS_A9" pintype="passive"/>
+      <node ref="J3" pin="B4" pinfunction="VBUS_B4" pintype="passive"/>
+      <node ref="J3" pin="B9" pinfunction="VBUS_B9" pintype="passive"/>
+      <node ref="R16" pin="1" pintype="passive"/>
+      <node ref="U5" pin="5" pinfunction="VBUS_5" pintype="passive"/>
+    </net>
+    <net code="46" name="unconnected-(J3-SBU1-PadA8)" class="Default">
+      <node ref="J3" pin="A8" pinfunction="SBU1_A8" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="47" name="unconnected-(J3-SBU2-PadB8)" class="Default">
+      <node ref="J3" pin="B8" pinfunction="SBU2_B8" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="48" name="unconnected-(U1-IO1-Pad39)" class="Default">
+      <node ref="U1" pin="39" pinfunction="IO1_39" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="49" name="unconnected-(U1-IO2-Pad38)" class="Default">
+      <node ref="U1" pin="38" pinfunction="IO2_38" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="50" name="unconnected-(U1-IO3-Pad15)" class="Default">
+      <node ref="U1" pin="15" pinfunction="IO3_15" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="51" name="unconnected-(U1-IO21-Pad23)" class="Default">
+      <node ref="U1" pin="23" pinfunction="IO21_23" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="52" name="unconnected-(U1-IO35-Pad28)" class="Default">
+      <node ref="U1" pin="28" pinfunction="IO35_28" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="53" name="unconnected-(U1-IO36-Pad29)" class="Default">
+      <node ref="U1" pin="29" pinfunction="IO36_29" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="54" name="unconnected-(U1-IO37-Pad30)" class="Default">
+      <node ref="U1" pin="30" pinfunction="IO37_30" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="55" name="unconnected-(U1-IO38-Pad31)" class="Default">
+      <node ref="U1" pin="31" pinfunction="IO38_31" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="56" name="unconnected-(U1-IO39-Pad32)" class="Default">
+      <node ref="U1" pin="32" pinfunction="IO39_32" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="57" name="unconnected-(U1-IO40-Pad33)" class="Default">
+      <node ref="U1" pin="33" pinfunction="IO40_33" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="58" name="unconnected-(U1-IO41-Pad34)" class="Default">
+      <node ref="U1" pin="34" pinfunction="IO41_34" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="59" name="unconnected-(U1-IO42-Pad35)" class="Default">
+      <node ref="U1" pin="35" pinfunction="IO42_35" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="60" name="unconnected-(U1-IO45-Pad26)" class="Default">
+      <node ref="U1" pin="26" pinfunction="IO45_26" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="61" name="unconnected-(U1-IO46-Pad16)" class="Default">
+      <node ref="U1" pin="16" pinfunction="IO46_16" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="62" name="unconnected-(U1-IO47-Pad24)" class="Default">
+      <node ref="U1" pin="24" pinfunction="IO47_24" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="63" name="unconnected-(U1-IO48-Pad25)" class="Default">
+      <node ref="U1" pin="25" pinfunction="IO48_25" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="64" name="unconnected-(U3-NC-Pad5)" class="Default">
+      <node ref="U3" pin="5" pinfunction="NC_5" pintype="no_connect"/>
+    </net>
+    <net code="65" name="unconnected-(U3-NC-Pad6)" class="Default">
+      <node ref="U3" pin="6" pinfunction="NC_6" pintype="no_connect"/>
+    </net>
+    <net code="66" name="unconnected-(U3-NC-Pad12)" class="Default">
+      <node ref="U3" pin="12" pinfunction="NC_12" pintype="no_connect"/>
+    </net>
+    <net code="67" name="unconnected-(U3-NC-Pad13)" class="Default">
+      <node ref="U3" pin="13" pinfunction="NC_13" pintype="no_connect"/>
+    </net>
+  </nets>
+</export>

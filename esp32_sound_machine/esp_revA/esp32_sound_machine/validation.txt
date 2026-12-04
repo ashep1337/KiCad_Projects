@@ -1,0 +1,51 @@
+PASS 5V_IN: 2 critical pins
+PASS 5V_FUSED: 2 critical pins
+PASS 5V_REV: 2 critical pins
+PASS 5V_MAIN: 10 critical pins
+PASS REV_GATE: 2 critical pins
+PASS BUCK_SW: 3 critical pins
+PASS BUCK_BST: 2 critical pins
+PASS 3V3: 4 critical pins
+PASS GND: 17 critical pins
+PASS ESP_EN: 4 critical pins
+PASS ESP_BOOT: 3 critical pins
+PASS SD_CS: 3 critical pins
+PASS SD_MOSI: 3 critical pins
+PASS SD_SCK_IO: 2 critical pins
+PASS SD_SCK: 2 critical pins
+PASS SD_MISO: 3 critical pins
+PASS SD_DAT1: 2 critical pins
+PASS SD_DAT2: 2 critical pins
+PASS SD_DETECT: 3 critical pins
+PASS I2S_BCLK: 2 critical pins
+PASS I2S_LRCLK: 2 critical pins
+PASS I2S_DOUT: 2 critical pins
+PASS AMP_BCLK: 2 critical pins
+PASS AMP_LRCLK: 2 critical pins
+PASS AMP_DIN: 2 critical pins
+PASS AMP_ENABLE: 3 critical pins
+PASS SPK_P: 2 critical pins
+PASS SPK_N: 2 critical pins
+PASS LED_DATA_3V3: 3 critical pins
+PASS LED_BUF: 2 critical pins
+PASS LED_DIN: 2 critical pins
+PASS BTN_MODE: 4 critical pins
+PASS BTN_NEXT: 4 critical pins
+PASS BTN_VOLUME: 4 critical pins
+PASS BTN_LIGHT: 4 critical pins
+PASS USB_VBUS: 6 critical pins
+PASS USB_PRESENT: 4 critical pins
+PASS USB_DP: 5 critical pins
+PASS USB_DM: 5 critical pins
+PASS USB_DP_MCU: 2 critical pins
+PASS USB_DM_MCU: 2 critical pins
+PASS USB_CC1: 2 critical pins
+PASS USB_CC2: 2 critical pins
+PASS USB VBUS, switched 5V and 3V3 are distinct nets
+PASS all assigned footprints exist and cover netlisted pin numbers
+PASS BOM footprint, manufacturer and MPN match every schematic component
+PASS BOM: 38 grouped lines; all have manufacturer and MPN
+PASS purchasing quantity: 71 components, including off-board SW1
+PASS KiCad CLI ERC: 0 errors, 0 warnings (2026-11-30T22:40:35)
+PASS KiCad CLI DRC: 0 errors, warnings, unconnected pads and schematic-parity issues (2026-11-30T22:40:37)
+LIMIT: connectivity checks do not validate PCB layout, stock or physical operation

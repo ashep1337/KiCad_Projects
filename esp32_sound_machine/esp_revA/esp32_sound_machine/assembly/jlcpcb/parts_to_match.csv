@@ -1,0 +1,21 @@
+Designator,Quantity,Value,Footprint,Manufacturer,MPN,Reason
+"C1,C32",2,100u / 16V,CP_Elec_6.3x5.8,Panasonic,EEE-FK1C101P,No verified LCSC code recorded; select exact MPN or approve a substitution
+"C2,C4,C5",3,22u / 16V X7R,C_1206_3216Metric,Murata,GRM31CZ71C226ME15L,No verified LCSC code recorded; select exact MPN or approve a substitution
+"C11,C13,C3,C30,C34,C50,C51,C52,C53,C54,C6",11,100n / 16V,C_0603_1608Metric,Murata,GRM188R71C104KA01D,No verified LCSC code recorded; select exact MPN or approve a substitution
+"C10,C31,C33",3,10u / 10V,C_0805_2012Metric,Murata,GRM21BR61A106KE19L,No verified LCSC code recorded; select exact MPN or approve a substitution
+C12,1,1u / 10V,C_0603_1608Metric,Murata,GRM188R71A105KA61D,No verified LCSC code recorded; select exact MPN or approve a substitution
+C14,1,10n / 50V,C_0603_1608Metric,Murata,GRM188R71H103KA01D,No verified LCSC code recorded; select exact MPN or approve a substitution
+C55,1,1000u / 10V,CP_Elec_10x10.5,Panasonic,EEE-FK1A102P,No verified LCSC code recorded; select exact MPN or approve a substitution
+D1,1,SMBJ5.0CA,D_SMB,Littelfuse,SMBJ5.0CA,No verified LCSC code recorded; select exact MPN or approve a substitution
+J3,1,USB4105-GF-A / PROGRAM,USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,GCT,USB4105-GF-A,No verified LCSC code recorded; select exact MPN or approve a substitution
+J7,1,DM3AT-SF-PEJM5,microSD_HC_Hirose_DM3AT-SF-PEJM5,Hirose,DM3AT-SF-PEJM5,No verified LCSC code recorded; select exact MPN or approve a substitution
+"R1,R16,R30,R54",4,100k,R_0603_1608Metric,Yageo,RC0603FR-07100KL,No verified LCSC code recorded; select exact MPN or approve a substitution
+"R10,R11,R39,R50,R51,R52,R53",7,10k,R_0603_1608Metric,Yageo,RC0603FR-0710KL,No verified LCSC code recorded; select exact MPN or approve a substitution
+"R12,R13",2,5.1k 1%,R_0603_1608Metric,Yageo,RC0603FR-075K1L,No verified LCSC code recorded; select exact MPN or approve a substitution
+"R14,R15",2,22,R_0603_1608Metric,Yageo,RC0603FR-0722RL,No verified LCSC code recorded; select exact MPN or approve a substitution
+R17,1,150k,R_0603_1608Metric,Yageo,RC0603FR-07150KL,No verified LCSC code recorded; select exact MPN or approve a substitution
+"R31,R32,R33,R40",4,33,R_0603_1608Metric,Yageo,RC0603FR-0733RL,No verified LCSC code recorded; select exact MPN or approve a substitution
+"R34,R35,R36,R37,R38",5,47k,R_0603_1608Metric,Yageo,RC0603FR-0747KL,No verified LCSC code recorded; select exact MPN or approve a substitution
+R55,1,330,R_0603_1608Metric,Yageo,RC0603FR-07330RL,No verified LCSC code recorded; select exact MPN or approve a substitution
+U3,1,MAX98357AETE+T,TQFN-16-1EP_3x3mm_P0.5mm_EP1.23x1.23mm,Analog Devices,MAX98357AETE+T,No verified LCSC code recorded; select exact MPN or approve a substitution
+U5,1,USBLC6-2SC6,SOT-23-6,STMicroelectronics,USBLC6-2SC6,No verified LCSC code recorded; select exact MPN or approve a substitution

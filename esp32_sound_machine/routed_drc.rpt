@@ -1,0 +1,38 @@
+** Drc report for esp32_sound_machine.kicad_pcb **
+** Created on 2026-11-22T22:07:26 **
+** Report includes: Errors, Warnings **
+
+** Found 5 DRC violations **
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(123.8000 mm, 91.2000 mm): PCB text '1:5V  2:DATA  3:GND' on F.Silkscreen
+    @(116.8544 mm, 90.9100 mm): Segment of C32 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(122.6100 mm, 90.9100 mm): Segment of C32 on F.Silkscreen
+    @(123.8000 mm, 91.2000 mm): PCB text '1:5V  2:DATA  3:GND' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1500 mm; actual 0.1100 mm)
+    Rule: board setup constraints silk; warning
+    @(124.2000 mm, 60.6200 mm): Polygon of J1 on F.Silkscreen
+    @(121.9000 mm, 61.4000 mm): Segment of L1 on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(124.2000 mm, 57.7000 mm): PCB text '+5V' on F.Silkscreen
+    @(124.2000 mm, 55.9000 mm): PTH pad 1 [5V_IN] of J1
+[silk_edge_clearance]: Silkscreen clipped by board edge (board setup constraints silk clearance 0.1500 mm; actual 0.1100 mm)
+    Rule: board setup constraints silk; warning
+    @(140.0000 mm, 53.0000 mm): Segment on Edge.Cuts
+    @(139.2200 mm, 74.0000 mm): Polygon of J2 on F.Silkscreen
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

@@ -1,0 +1,17 @@
+(version 1)
+
+# Explicit prototype fabrication minima: 0.15 mm copper spacing and traces.
+(rule "Low-voltage prototype copper clearance"
+  (constraint clearance (min 0.15mm)))
+
+# The 0.32/0.16 mm USB trunk targets ~90 ohm differential on the stated
+# stackup. The fabricator must confirm the actual dielectric and impedance.
+(rule "USB differential spacing"
+  (condition "A.NetName == 'USB_DP' || A.NetName == 'USB_DM'")
+  (constraint clearance (min 0.15mm)))
+
+# The manufacturer's USB4105 land pattern has 0.194 mm copper clearance
+# to its own plastic locating holes. This exception applies ONLY within J3.
+(rule "USB4105 manufacturer locating-hole land pattern"
+  (condition "A.memberOfFootprint('J3') && B.memberOfFootprint('J3')")
+  (constraint hole_clearance (min 0.18mm)))
